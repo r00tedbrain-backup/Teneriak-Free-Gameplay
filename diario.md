@@ -4,6 +4,13 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **El cielo de noche** ya no es negro: es el de una ciudad junto a Barcelona en 2010, gris azulado, con el resplandor
+  anaranjado de las farolas de sodio más fuerte hacia Barcelona y solo unas pocas estrellas.
+- **Los láseres de las fiestas,** como los haces: de día, sin humo, casi no se ven.
+
+![El cielo de noche](capturas/2026-12-29/63_cielo_noche.jpg)
+![Al atardecer](capturas/2026-12-29/64_atardecer_entrada.jpg)
+
 - **La noche:** el mundo puede empezar a cualquier hora, para ver la noche sin esperar. Las luces de las casas, los
   talleres y algunas farolas ya no atraviesan las paredes: hacen sombra, también la de los muebles. Las hogueras ya no
   se pueden pisar: se encienden desde fuera del círculo de piedras.
