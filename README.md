@@ -19,10 +19,11 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   alta, la habitable, y de ahí se pasa a la de la nave 1, con los comedores comunes y el centro social. La planta baja
   está abandonada, con máquinas viejas de curtidos y de textil.
 - **La okupa:**
-  - viviendas, el skatepark, el centro social y los talleres;
+  - viviendas, el skatepark (de hormigón, como era), el centro social y los talleres;
   - hogueras que se encienden y generadores que suenan de noche;
   - camiones, furgonetas, autocaravanas y caravanas aparcados dentro de las naves y en los pasillos, como donde se
     vive, con las cortinas encendidas de noche;
+  - perros sueltos: de noche, junto a las hogueras; de día, a la sombra;
   - lo que no se sabe con certeza va marcado como provisional.
 - **Las fiestas:**
   - en las naves 4 y 5 y en un patio al aire libre, con torres de cajas, truss con cabezas móviles al ritmo de la
@@ -34,6 +35,8 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **La comunidad:**
   - con la energía se trabaja, cada sitio con su horario: la barra de las fiestas, el bar, el restaurante, el taller de
     ropa, la serigrafía y los talleres mecánicos. Lo que se gana va a una caja común, en el centro social;
+  - cada trabajo es un minijuego corto: memorizar un pedido y servirlo, cocinar a tiempo, coser siguiendo la línea de
+    tiza, estampar camisetas al ritmo justo o arreglar un motor. Lo que se cobra no depende de cómo salga;
   - en asamblea, también en el centro social, se decide en qué se gasta, y se ve: una fiesta grande, con más cajas y
     más focos; una barra nueva para el bar; una cocina nueva para el restaurante, o sofás y un proyector para el centro
     social. Se vota con las teclas 1 a 4;
@@ -45,12 +48,16 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   los muros, y cada uno lleva su linterna (con la F). Dentro de las naves hay menos luz que fuera: las que no tienen
   lámparas quedan casi a oscuras. Para probarla sin esperar, el mundo puede empezar a cualquier hora.
 - **Los pasos** suenan según lo que se pisa: cemento, asfalto, tierra, grava, hierba, madera, cerámica o metal.
-- **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
-  del poble. Se ven los motes y las linternas de los demás. Si se pierde la conexión, se vuelve al menú y se explica
-  por qué.
+- **Online:** un servidor en internet, siempre encendido. En el menú, «Jugar online» dice cuántos hay conectados, sin
+  escribir ninguna dirección. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente del
+  poble. Se ven los motes y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
+  quién está conectado. Si se pierde la conexión, se vuelve al menú y se explica por qué.
+- **En el móvil:** se está preparando la versión para Android e iPhone, en el mismo mundo que el ordenador, con
+  controles táctiles: un joystick, mirar con el dedo y botones.
 - **Lo siguiente:**
   - los personajes de cada grupo, en cuanto estén sus fichas;
-  - que las sombras de las luces de noche no cuesten de más.
+  - jugar en el móvil;
+  - patinar en el skatepark.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
 maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
@@ -67,7 +74,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Un tren de cercanías](capturas/2026-12-29/07_tren_cercanias.jpg)<br>Un tren de cercanías delante del recinto | ![La C/ Bilbao de noche](capturas/2026-12-29/08_calle_bilbao_noche.jpg)<br>La C/ Bilbao de noche |
 | ![La entrada a las once de la noche](capturas/2026-12-29/58_noche_entrada_23h.jpg)<br>La entrada principal a las once de la noche, con las farolas | ![El cielo de noche](capturas/2026-12-29/63_cielo_noche.jpg)<br>El cielo de noche: gris azulado, con el resplandor de las farolas hacia Barcelona |
 | ![Al atardecer](capturas/2026-12-29/64_atardecer_entrada.jpg)<br>La entrada al atardecer, a las nueve menos cuarto | ![El bar de noche](capturas/2026-12-29/65_bar_noche.jpg)<br>El bar de noche, con las bombillas |
-| ![El skatepark de noche](capturas/2026-12-29/66_skatepark_noche.jpg)<br>El skatepark de la nave 2 de noche, con los fluorescentes: donde no llegan, casi a oscuras | |
+| ![El skatepark de noche](capturas/2026-12-29/66_skatepark_noche.jpg)<br>El skatepark de la nave 2 de noche, con los fluorescentes: donde no llegan, casi a oscuras | ![El skatepark de hormigón](capturas/2026-12-29/75_skatepark_hormigon.jpg)<br>El skatepark, de hormigón, como era |
 
 ### Por dentro
 
@@ -90,7 +97,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Vehículos de la okupa](capturas/2026-12-29/19_vehiculos_okupa.jpg)<br>Camiones vivienda, furgonetas, una camper y una caravana, sin marcas | ![Dentro de la nave 7](capturas/2026-12-29/53_vehiculos_nave_7.jpg)<br>Dentro de la nave 7: camiones y autocaravanas, con su mesa, bidones y bicicleta |
 | ![Caravanas de noche](capturas/2026-12-29/54_caravanas_noche.jpg)<br>De noche, las cortinas encendidas | ![La nave 9](capturas/2026-12-29/55_vehiculos_nave_9.jpg)<br>Una caravana con toldo en la nave 9 |
 | ![Un pasillo entre naves](capturas/2026-12-29/56_pasillo_camiones.jpg)<br>Camiones vivienda en un pasillo entre naves | ![La hoguera del patio de las ruinas](capturas/2026-12-29/60_hoguera_patio_ruinas.jpg)<br>La hoguera del patio de las ruinas: se usa desde fuera del círculo de piedras |
-| ![El chalet de noche](capturas/2026-12-29/61_chalet_planta_alta_noche.jpg)<br>La planta alta del chalet de noche, con las sombras de los muebles | |
+| ![El chalet de noche](capturas/2026-12-29/61_chalet_planta_alta_noche.jpg)<br>La planta alta del chalet de noche, con las sombras de los muebles | ![Perros junto a la hoguera](capturas/2026-12-29/76_perros_hoguera.jpg)<br>De noche, los perros se sientan junto a las hogueras |
 
 ### Las fiestas
 
@@ -111,6 +118,8 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![El bar arreglado](capturas/2026-12-29/46_bar_arreglado.jpg)<br>El bar, arreglado con la caja común: barra nueva y luces | ![Sofás y proyector](capturas/2026-12-29/47_centro_social_proyector.jpg)<br>Sofás y un proyector para el centro social |
 | ![La cocina nueva](capturas/2026-12-29/49_cocina_nueva.jpg)<br>La cocina nueva del restaurante | ![El bar, cerrado](capturas/2026-12-29/50_bar_cerrado.jpg)<br>Cada trabajo tiene su horario: «El bar abre a las 19:00» |
 | ![La hora en pantalla](capturas/2026-12-29/51_hora_en_pantalla.jpg)<br>La hora del mundo, encima de la energía | ![La caja no llega](capturas/2026-12-29/62_asamblea_caja_corta.jpg)<br>Si la caja común no llega, «Convocar» sale apagado y dice cuánto falta |
+| ![Cocinar](capturas/2026-12-29/70_minijuego_cocinar.jpg)<br>Minijuego del restaurante: parar la aguja en la zona clara, cuatro veces | ![Coser](capturas/2026-12-29/71_minijuego_coser.jpg)<br>En el taller de ropa: seguir la línea de tiza con la aguja |
+| ![Estampar camisetas](capturas/2026-12-29/72_minijuego_estampar.jpg)<br>En la serigrafía: pasar la rasqueta ni muy deprisa ni muy despacio | |
 
 ### El juego
 
@@ -118,6 +127,9 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 |---|---|
 | ![El lobby](capturas/2026-12-29/22_lobby.jpg)<br>El lobby: mote, grupo y entrar solo o conectarse | ![La pausa](capturas/2026-12-29/23_pausa.jpg)<br>La pausa |
 | ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)<br>Online, de noche, con las linternas de otros jugadores (maniquíes de prueba) | ![La energía](capturas/2026-12-29/29_energia.jpg)<br>La barra de energía, abajo a la izquierda: sube bailando |
+| ![Jugar online](capturas/2026-12-29/67_jugar_online.jpg)<br>«Jugar online», con cuántos hay conectados | ![Quién está conectado](capturas/2026-12-29/68_quien_esta_conectado.jpg)<br>Manteniendo el Tab, quién está conectado y de qué grupo es |
+| ![El chat](capturas/2026-12-29/69_chat.jpg)<br>El chat, con la T | ![En el móvil](capturas/2026-12-29/73_movil_controles.jpg)<br>En el móvil: joystick a la izquierda, mirar con el dedo a la derecha y botones |
+| ![Un minijuego en el móvil](capturas/2026-12-29/74_movil_minijuego.jpg)<br>Los minijuegos, con botones para el dedo | |
 
 ## Fuentes
 
@@ -132,7 +144,10 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Calles y edificios de alrededor: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright),
   [ODbL](https://opendatacommons.org/licenses/odbl/).
-- Texturas: [ambientCG](https://ambientcg.com) y [Poly Haven](https://polyhaven.com), CC0.
+- Texturas: [ambientCG](https://ambientcg.com), CC0. Muebles, barriles y otros objetos, con sus texturas:
+  [Poly Haven](https://polyhaven.com), CC0.
+- Perros: «German Shepherd» y «Labrador Retriever», de [vinish.dev](https://vinish.dev/free-3d-models/),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Música de las fiestas, de [Freesound](https://freesound.org), CC0: gis_sweden y Doctor_Dreamchip.
 - Pasos, de [Freesound](https://freesound.org), CC0: florianreichelt, kyles, aglinder, Nox_Sound, Fission9, SpliceSound
   y Phil25.

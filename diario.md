@@ -4,6 +4,29 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **Jugar online:** el servidor está en internet y el juego lo trae dentro. En el menú, «Jugar online», que dice
+  cuántos hay conectados; no hay que escribir ninguna dirección.
+- **Chat y quién está conectado:** con la T se escribe a todos; manteniendo el Tab, la lista de conectados con su
+  grupo.
+- **Minijuegos:** cada trabajo es un minijuego corto antes de cobrar: memorizar un pedido y servirlo en la barra,
+  parar la aguja a tiempo en la cocina, coser siguiendo la línea de tiza, estampar camisetas al ritmo justo o arreglar
+  un motor. Lo que se cobra no depende de cómo salga.
+- **El skatepark** ya es de hormigón, como era.
+- **Perros sueltos:** de noche se sientan junto a las hogueras y de día buscan la sombra.
+- **En el móvil:** en marcha la versión para Android e iPhone, en el mismo mundo que el ordenador, con controles
+  táctiles: un joystick, mirar con el dedo y botones. La interfaz se agranda para leerla y tocarla.
+
+![Jugar online](capturas/2026-12-29/67_jugar_online.jpg)
+![Quién está conectado](capturas/2026-12-29/68_quien_esta_conectado.jpg)
+![El chat](capturas/2026-12-29/69_chat.jpg)
+![Cocinar](capturas/2026-12-29/70_minijuego_cocinar.jpg)
+![Coser](capturas/2026-12-29/71_minijuego_coser.jpg)
+![Estampar camisetas](capturas/2026-12-29/72_minijuego_estampar.jpg)
+![El skatepark de hormigón](capturas/2026-12-29/75_skatepark_hormigon.jpg)
+![Perros junto a la hoguera](capturas/2026-12-29/76_perros_hoguera.jpg)
+![En el móvil](capturas/2026-12-29/73_movil_controles.jpg)
+![Un minijuego en el móvil](capturas/2026-12-29/74_movil_minijuego.jpg)
+
 - **Dentro de las naves, de noche,** ya hay menos luz que fuera: las que no tienen lámparas quedan casi a oscuras, y
   hace falta la linterna.
 - **La linterna** ya no alumbra el cuerpo de quien la lleva.
