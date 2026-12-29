@@ -153,10 +153,15 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 - Texturas: [ambientCG](https://ambientcg.com), CC0. Muebles, barriles y otros objetos, con sus texturas:
   [Poly Haven](https://polyhaven.com), CC0.
 - Perros: «German Shepherd» y «Labrador Retriever», de [vinish.dev](https://vinish.dev/free-3d-models/),
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). En el juego van decimados (con menos triángulos).
 - Música de las fiestas, de [Freesound](https://freesound.org), CC0: gis_sweden y Doctor_Dreamchip.
-- Pasos, de [Freesound](https://freesound.org), CC0: florianreichelt, kyles, aglinder, Nox_Sound, Fission9, SpliceSound
-  y Phil25.
+- Sonidos de [Freesound](https://freesound.org), recortados y adaptados:
+  - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): [xserra](https://freesound.org/s/141559/),
+    [byronabadia](https://freesound.org/s/651814/), [kevp888](https://freesound.org/s/633944/), klankbeeld
+    ([1](https://freesound.org/s/233601/) y [2](https://freesound.org/s/219877/)) y
+    [dobroide](https://freesound.org/s/504677/);
+  - CC0: Yoyodaman234, keweldog, spirit.zip, HECKFRICKER, jameswrowles, be_a_hero_not_a_patriot, brittmosel, kyles,
+    SuperStudioBR, florianreichelt, aglinder, Nox_Sound, Fission9, SpliceSound y Phil25.
 
 El resto (modelos, escenas y textos) es del proyecto. La licencia del repositorio está en [LICENSE](LICENSE); el
 material de terceros mantiene la suya.
