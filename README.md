@@ -40,12 +40,15 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - la hora del mundo, en pantalla, para saber qué está abierto, y un mapa del recinto (con la M) con lo que pasa ahora:
     las fiestas en marcha o por montar, los trabajos abiertos y cerrados, y la asamblea con la caja común;
   - al empezar, unas pistas cuentan cómo va: montar una fiesta, bailar, trabajar y decidir en asamblea.
+- **La noche:** se encienden las farolas y las luces de las casas y los talleres, que ya no atraviesan los muros, y
+  cada uno lleva su linterna (con la F). Para probarla sin esperar, el mundo puede empezar a cualquier hora.
+- **Los pasos** suenan según lo que se pisa: cemento, asfalto, tierra, grava, hierba, madera, cerámica o metal.
 - **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
   del poble. Se ven los motes y las linternas de los demás. Si se pierde la conexión, se vuelve al menú y se explica
   por qué.
 - **Lo siguiente:**
-  - los pasos, que suenan según lo que se pisa: cemento, asfalto, tierra, grava, madera, cerámica o metal;
-  - que la luz de cada sitio no atraviese los muros de al lado.
+  - un cielo de noche como el de entonces, con el resplandor anaranjado de las farolas y pocas estrellas;
+  - que la linterna no alumbre a través del cuerpo de quien la lleva.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
 maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
@@ -60,6 +63,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![La nave 1 desde la C/ Bilbao](capturas/2026-12-29/03_nave_1_calle_bilbao.jpg)<br>La nave 1 desde la C/ Bilbao | ![Las naves desde el aire](capturas/2026-12-29/04_aerea_naves.jpg)<br>Las naves desde el aire |
 | ![El recinto vallado](capturas/2026-12-29/05_aerea_recinto_vallado.jpg)<br>El recinto vallado, con Mollet alrededor | ![La chimenea](capturas/2026-12-29/06_chimenea.jpg)<br>La chimenea |
 | ![Un tren de cercanías](capturas/2026-12-29/07_tren_cercanias.jpg)<br>Un tren de cercanías delante del recinto | ![La C/ Bilbao de noche](capturas/2026-12-29/08_calle_bilbao_noche.jpg)<br>La C/ Bilbao de noche |
+| ![La entrada a las once de la noche](capturas/2026-12-29/58_noche_entrada_23h.jpg)<br>La entrada principal a las once de la noche, con las farolas | |
 
 ### Por dentro
 
@@ -81,7 +85,8 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Una farola de noche](capturas/2026-12-29/17_farola_noche.jpg)<br>Una farola en un paso entre naves | ![La nave 7 de noche](capturas/2026-12-29/18_nave_7_noche.jpg)<br>La nave 7 de noche |
 | ![Vehículos de la okupa](capturas/2026-12-29/19_vehiculos_okupa.jpg)<br>Camiones vivienda, furgonetas, una camper y una caravana, sin marcas | ![Dentro de la nave 7](capturas/2026-12-29/53_vehiculos_nave_7.jpg)<br>Dentro de la nave 7: camiones y autocaravanas, con su mesa, bidones y bicicleta |
 | ![Caravanas de noche](capturas/2026-12-29/54_caravanas_noche.jpg)<br>De noche, las cortinas encendidas | ![La nave 9](capturas/2026-12-29/55_vehiculos_nave_9.jpg)<br>Una caravana con toldo en la nave 9 |
-| ![Un pasillo entre naves](capturas/2026-12-29/56_pasillo_camiones.jpg)<br>Camiones vivienda en un pasillo entre naves | |
+| ![Un pasillo entre naves](capturas/2026-12-29/56_pasillo_camiones.jpg)<br>Camiones vivienda en un pasillo entre naves | ![La hoguera del patio de las ruinas](capturas/2026-12-29/60_hoguera_patio_ruinas.jpg)<br>La hoguera del patio de las ruinas: se usa desde fuera del círculo de piedras |
+| ![El chalet de noche](capturas/2026-12-29/61_chalet_planta_alta_noche.jpg)<br>La planta alta del chalet de noche, con las sombras de los muebles | |
 
 ### Las fiestas
 
@@ -90,7 +95,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Las torres de cajas](capturas/2026-12-29/25_fiesta_nave_4_torres.jpg)<br>Las torres de cajas y la cabina, en la nave 4 | ![Láseres en la nave 4](capturas/2026-12-29/26_fiesta_nave_4_laseres.jpg)<br>Láseres por encima de la pista |
 | ![La pista de la nave 4](capturas/2026-12-29/28_fiesta_nave_4_pista.jpg)<br>La pista a oscuras, con las cabezas móviles | ![La fiesta del patio](capturas/2026-12-29/27_fiesta_patio_camiones.jpg)<br>La fiesta del patio, con los camiones del equipo detrás |
 | ![Una fiesta grande](capturas/2026-12-29/44_fiesta_grande_laseres.jpg)<br>Una fiesta grande, decidida en asamblea: un muro de cajas más largo | ![La fiesta grande de la nave 4](capturas/2026-12-29/45_fiesta_grande_nave_4.jpg)<br>Más focos sobre la pista |
-| ![La cabina del DJ](capturas/2026-12-29/57_cabina_dj_nave_5.jpg)<br>La cabina del DJ en la nave 5: quien se pone a los platos pincha y cambia de tema | |
+| ![La cabina del DJ](capturas/2026-12-29/57_cabina_dj_nave_5.jpg)<br>La cabina del DJ en la nave 5: quien se pone a los platos pincha y cambia de tema | ![Los haces de noche](capturas/2026-12-29/59_haces_nave_4_noche.jpg)<br>Los haces de las cabezas móviles, de noche; de día, sin humo, casi no se ven |
 
 ### La comunidad
 
@@ -101,7 +106,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Lo que se ha decidido](capturas/2026-12-29/38_asamblea_resultado.jpg)<br>Lo que decide la asamblea se anuncia a todos | ![La sala de la asamblea](capturas/2026-12-29/48_sala_asamblea.jpg)<br>La sala de la asamblea, en el centro social |
 | ![El bar arreglado](capturas/2026-12-29/46_bar_arreglado.jpg)<br>El bar, arreglado con la caja común: barra nueva y luces | ![Sofás y proyector](capturas/2026-12-29/47_centro_social_proyector.jpg)<br>Sofás y un proyector para el centro social |
 | ![La cocina nueva](capturas/2026-12-29/49_cocina_nueva.jpg)<br>La cocina nueva del restaurante | ![El bar, cerrado](capturas/2026-12-29/50_bar_cerrado.jpg)<br>Cada trabajo tiene su horario: «El bar abre a las 19:00» |
-| ![La hora en pantalla](capturas/2026-12-29/51_hora_en_pantalla.jpg)<br>La hora del mundo, encima de la energía | |
+| ![La hora en pantalla](capturas/2026-12-29/51_hora_en_pantalla.jpg)<br>La hora del mundo, encima de la energía | ![La caja no llega](capturas/2026-12-29/62_asamblea_caja_corta.jpg)<br>Si la caja común no llega, «Convocar» sale apagado y dice cuánto falta |
 
 ### El juego
 
@@ -125,6 +130,8 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
   [ODbL](https://opendatacommons.org/licenses/odbl/).
 - Texturas: [ambientCG](https://ambientcg.com) y [Poly Haven](https://polyhaven.com), CC0.
 - Música de las fiestas, de [Freesound](https://freesound.org), CC0: gis_sweden y Doctor_Dreamchip.
+- Pasos, de [Freesound](https://freesound.org), CC0: florianreichelt, kyles, aglinder, Nox_Sound, Fission9, SpliceSound
+  y Phil25.
 
 El resto (modelos, escenas y textos) es del proyecto. La licencia del repositorio está en [LICENSE](LICENSE); el
 material de terceros mantiene la suya.

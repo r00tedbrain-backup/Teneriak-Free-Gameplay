@@ -4,6 +4,22 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **La noche:** el mundo puede empezar a cualquier hora, para ver la noche sin esperar. Las luces de las casas, los
+  talleres y algunas farolas ya no atraviesan las paredes: hacen sombra, también la de los muebles. Las hogueras ya no
+  se pueden pisar: se encienden desde fuera del círculo de piedras.
+- **Los pasos** suenan según lo que se pisa: el asfalto de la calle, la tierra de los patios, la grava de las vías, el
+  cemento de las naves, el parquet y la cerámica de las plantas altas, la madera de las escaleras y de las rampas del
+  skatepark, y el metal de la chatarra.
+- **Los haces de las fiestas,** más finos y difuminados. De día, sin humo, casi no se ven.
+- **La asamblea:** si la caja común no llega para lo que se propone, «Convocar» sale apagado y dice cuánto falta, y el
+  panel de votar ya no queda tapado por los avisos.
+
+![La entrada a las once de la noche](capturas/2026-12-29/58_noche_entrada_23h.jpg)
+![Los haces de noche](capturas/2026-12-29/59_haces_nave_4_noche.jpg)
+![La hoguera del patio de las ruinas](capturas/2026-12-29/60_hoguera_patio_ruinas.jpg)
+![El chalet de noche](capturas/2026-12-29/61_chalet_planta_alta_noche.jpg)
+![La caja no llega](capturas/2026-12-29/62_asamblea_caja_corta.jpg)
+
 - **Pinchar:** detrás de la mesa de cada fiesta, a la altura de los platos, se pincha: el cuerpo se gira hacia la
   pista, pone las manos en los platos, mueve la cabeza al ritmo y de vez en cuando se lleva una mano a la oreja.
   Pinchando se coge energía igual que bailando, y desde allí se puede cambiar de tema para todos, como mucho una vez
