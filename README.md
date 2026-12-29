@@ -9,7 +9,7 @@ Blender, con aspecto realista.
 
 Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarrollo va en un repositorio privado.
 
-## Cómo va (29/12/2026)
+## Cómo va (30/12/2026)
 
 - **El recinto:**
   - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC;
@@ -51,13 +51,17 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **Online:** un servidor en internet, siempre encendido. En el menú, «Jugar online» dice cuántos hay conectados, sin
   escribir ninguna dirección. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente del
   poble. Se ven los motes y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
-  quién está conectado. Si se pierde la conexión, se vuelve al menú y se explica por qué.
-- **En el móvil:** se está preparando la versión para Android e iPhone, en el mismo mundo que el ordenador, con
-  controles táctiles: un joystick, mirar con el dedo y botones.
+  quién está conectado. Si se pierde la conexión, se vuelve al menú y se explica por qué. Caben unas 100 personas a
+  la vez: los cuerpos de los demás se simplifican con la distancia.
+- **En el móvil:** la beta 3, del 30/12/2026, es la primera para Android e iPhone, en el mismo mundo que el ordenador,
+  con controles táctiles: un joystick, mirar con el dedo y botones. De momento la prueban unos amigos.
+- **«Cómo se juega»,** en el menú de inicio y en la pausa, cuenta lo que se puede hacer, con las teclas o con los
+  botones del móvil.
 - **Lo siguiente:**
   - los personajes de cada grupo, en cuanto estén sus fichas;
-  - jugar en el móvil;
-  - patinar en el skatepark.
+  - patinar en el skatepark;
+  - la estructura de la nave principal y de las oficinas según el catálogo de patrimonio de Mollet: pilares de
+    fundición y vigas de celosía de acero.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
 maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
@@ -129,13 +133,15 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)<br>Online, de noche, con las linternas de otros jugadores (maniquíes de prueba) | ![La energía](capturas/2026-12-29/29_energia.jpg)<br>La barra de energía, abajo a la izquierda: sube bailando |
 | ![Jugar online](capturas/2026-12-29/67_jugar_online.jpg)<br>«Jugar online», con cuántos hay conectados | ![Quién está conectado](capturas/2026-12-29/68_quien_esta_conectado.jpg)<br>Manteniendo el Tab, quién está conectado y de qué grupo es |
 | ![El chat](capturas/2026-12-29/69_chat.jpg)<br>El chat, con la T | ![En el móvil](capturas/2026-12-29/73_movil_controles.jpg)<br>En el móvil: joystick a la izquierda, mirar con el dedo a la derecha y botones |
-| ![Un minijuego en el móvil](capturas/2026-12-29/74_movil_minijuego.jpg)<br>Los minijuegos, con botones para el dedo | |
+| ![Un minijuego en el móvil](capturas/2026-12-29/74_movil_minijuego.jpg)<br>Los minijuegos, con botones para el dedo | ![Bienvenida en el móvil](capturas/2026-12-30/78_movil_bienvenida.jpg)<br>La primera vez, una tarjeta dice dónde está «Cómo se juega» |
+| ![Cómo se juega](capturas/2026-12-30/77_como_se_juega.jpg)<br>«Cómo se juega», en la pausa | ![Cien bailando](capturas/2026-12-30/79_cien_bailando.jpg)<br>Cien maniquíes de prueba bailando en la nave 4, para medir lo que cuestan 100 jugadores |
 
 ## Fuentes
 
 - Ortofotos y modelo de elevaciones del Institut Cartogràfic i Geològic de Catalunya (ICGC), de 2008 a 2012.
 - La prensa local de la época, entre otros somMollet,
   [6/2/2009](https://www.sommollet.cat/noticia/1954/uns-joves-okupen-la-teneria-i-hi-volen-habilitar-espais-per-a-tallers).
+- El catálogo de patrimonio del POUM de Mollet del Vallès (ficha AI.03.CA, «La Teneria», 2021).
 - Los recuerdos de quien vivió allí.
 
 ## Créditos del material de terceros que sale en las capturas

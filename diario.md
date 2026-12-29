@@ -2,6 +2,22 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 30/12/2026
+
+- **Beta 3:** la primera versión para el móvil, en Android e iPhone, en el mismo mundo que el ordenador. De momento la
+  prueban unos amigos.
+- **«Cómo se juega»:** en el menú de inicio y en la pausa, lo que se puede hacer: moverse, la energía, las fiestas, los
+  trabajos, la caja común y la asamblea, beber, el mapa, el chat y la linterna. Con las teclas en el ordenador y con
+  los botones en el móvil. La primera vez que se entra, una tarjeta dice dónde está.
+- **Cien a la vista:** los cuerpos de los demás jugadores se simplifican con la distancia (animación, malla y sombra).
+  Con 100 bailando en la nave 4, un tercio menos de polígonos.
+- **Lo próximo:** patinar, y la estructura de la nave principal y de las oficinas según la ficha del catálogo de
+  patrimonio de Mollet: pilares de fundición y vigas de celosía de acero.
+
+![Cómo se juega](capturas/2026-12-30/77_como_se_juega.jpg)
+![Bienvenida en el móvil](capturas/2026-12-30/78_movil_bienvenida.jpg)
+![Cien bailando](capturas/2026-12-30/79_cien_bailando.jpg)
+
 ## 29/12/2026
 
 - **Jugar online:** el servidor está en internet y el juego lo trae dentro. En el menú, «Jugar online», que dice
