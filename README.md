@@ -21,6 +21,8 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **La okupa:**
   - viviendas, el skatepark, el centro social y los talleres;
   - hogueras que se encienden y generadores que suenan de noche;
+  - camiones, furgonetas, autocaravanas y caravanas aparcados dentro de las naves y en los pasillos, como donde se
+    vive, con las cortinas encendidas de noche;
   - lo que no se sabe con certeza va marcado como provisional.
 - **Las fiestas:**
   - en las naves 4 y 5 y en un patio al aire libre, con torres de cajas, truss con cabezas móviles al ritmo de la
@@ -38,7 +40,6 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
   del poble. Se ven los motes y las linternas de los demás.
 - **Lo siguiente:**
-  - los camiones y las caravanas de la okupa dentro de las naves;
   - pinchar en las fiestas: ponerse a los platos y cambiar de tema;
   - un mapa del recinto con lo que pasa ahora: las fiestas en marcha, los trabajos abiertos y la asamblea.
 
@@ -74,7 +75,9 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![El centro social](capturas/2026-12-29/13_centro_social.jpg)<br>El centro social, en las oficinas | ![Una casa de la nave 18](capturas/2026-12-29/14_casa_nave_18.jpg)<br>Una casa de la nave 18 |
 | ![Una casa de la nave 3](capturas/2026-12-29/15_casa_nave_3.jpg)<br>Una casa de la nave 3 | ![Una hoguera de noche](capturas/2026-12-29/16_hoguera_noche.jpg)<br>Una hoguera de noche |
 | ![Una farola de noche](capturas/2026-12-29/17_farola_noche.jpg)<br>Una farola en un paso entre naves | ![La nave 7 de noche](capturas/2026-12-29/18_nave_7_noche.jpg)<br>La nave 7 de noche |
-| ![Vehículos de la okupa](capturas/2026-12-29/19_vehiculos_okupa.jpg)<br>Camiones vivienda, furgonetas, una camper y una caravana, sin marcas | |
+| ![Vehículos de la okupa](capturas/2026-12-29/19_vehiculos_okupa.jpg)<br>Camiones vivienda, furgonetas, una camper y una caravana, sin marcas | ![Dentro de la nave 7](capturas/2026-12-29/53_vehiculos_nave_7.jpg)<br>Dentro de la nave 7: camiones y autocaravanas, con su mesa, bidones y bicicleta |
+| ![Caravanas de noche](capturas/2026-12-29/54_caravanas_noche.jpg)<br>De noche, las cortinas encendidas | ![La nave 9](capturas/2026-12-29/55_vehiculos_nave_9.jpg)<br>Una caravana con toldo en la nave 9 |
+| ![Un pasillo entre naves](capturas/2026-12-29/56_pasillo_camiones.jpg)<br>Camiones vivienda en un pasillo entre naves | |
 
 ### Las fiestas
 

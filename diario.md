@@ -4,6 +4,16 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **Los vehículos de la okupa:** dieciocho camiones y catorce furgonetas, autocaravanas, campers y caravanas, como los
+  recuerda quien vivió allí: dentro de las naves, sobre todo en la 7 y en el norte de la 9, y en los pasillos entre
+  naves. Los que son vivienda están aparcados junto a la pared, con mesa, sillas, bidones, bicicleta y tendedero
+  delante, y de noche se encienden sus cortinas, cada uno a su hora. Dónde está cada uno es provisional.
+
+![Dentro de la nave 7](capturas/2026-12-29/53_vehiculos_nave_7.jpg)
+![Las caravanas de noche](capturas/2026-12-29/54_caravanas_noche.jpg)
+![La nave 9](capturas/2026-12-29/55_vehiculos_nave_9.jpg)
+![Un pasillo entre naves](capturas/2026-12-29/56_pasillo_camiones.jpg)
+
 - **Lo que decide la asamblea se ve:** una fiesta grande lleva un muro de cajas más largo y más focos, y en su barra se
   gana el doble; arreglar el bar le pone barra nueva y luces; con la cocina nueva, cocinar en el restaurante da más, y
   el centro social estrena sofás y un proyector.
