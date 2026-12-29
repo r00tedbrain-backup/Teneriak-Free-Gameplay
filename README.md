@@ -1,0 +1,93 @@
+# La Teneriak
+
+Un juego 3D en tercera persona que recrea La Tenería de Mollet del Vallès tal como era en 2010, cuando estaba okupada.
+Están las naves de la antigua fábrica de curtidos, la chimenea, las calles de alrededor y la vida de la okupa, con sus
+fiestas.
+
+Se juega online, en un mundo compartido que no se apaga, y pasan el día y la noche. Está hecho con Godot 4.7 y
+Blender, con aspecto realista.
+
+Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarrollo va en un repositorio privado.
+
+## Cómo va (29/12/2026)
+
+- **El recinto:**
+  - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC;
+  - sus interiores, el vallado y las dos entradas;
+  - alrededor, las calles, las vías con trenes de cercanías y los coches aparcados donde los enseña la ortofoto.
+- **La okupa:**
+  - viviendas, el skatepark, el centro social y los talleres;
+  - hogueras que se encienden y generadores que suenan de noche;
+  - lo que no se sabe con certeza va marcado como provisional.
+- **Las fiestas:**
+  - en las naves 4 y 5 y en un patio al aire libre;
+  - el equipo se monta por partes y se enciende, y la música suena a la vez para todos;
+  - quien se queda quieto en la pista baila y coge energía.
+- **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
+  del poble. Se ven los motes y las linternas de los demás.
+- **Lo siguiente:**
+  - que las fiestas se vean épicas;
+  - los camiones y las caravanas de la okupa dentro de las naves;
+  - la comunidad: trabajos, la caja común y las asambleas.
+
+**Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
+maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
+
+## Capturas
+
+### El recinto
+
+| | |
+|---|---|
+| ![La entrada principal](capturas/2026-12-29/01_entrada_chaflan.jpg)<br>La entrada principal, en el chaflán de la C/ Indústria con la C/ Bilbao | ![La entrada del edificio E](capturas/2026-12-29/02_entrada_e.jpg)<br>La entrada del edificio E, el de las oficinas |
+| ![La nave 1 desde la C/ Bilbao](capturas/2026-12-29/03_nave_1_calle_bilbao.jpg)<br>La nave 1 desde la C/ Bilbao | ![Las naves desde el aire](capturas/2026-12-29/04_aerea_naves.jpg)<br>Las naves desde el aire |
+| ![El recinto vallado](capturas/2026-12-29/05_aerea_recinto_vallado.jpg)<br>El recinto vallado, con Mollet alrededor | ![La chimenea](capturas/2026-12-29/06_chimenea.jpg)<br>La chimenea |
+| ![Un tren de cercanías](capturas/2026-12-29/07_tren_cercanias.jpg)<br>Un tren de cercanías delante del recinto | ![La C/ Bilbao de noche](capturas/2026-12-29/08_calle_bilbao_noche.jpg)<br>La C/ Bilbao de noche |
+
+### Por dentro
+
+| | |
+|---|---|
+| ![Dentro de la nave 7](capturas/2026-12-29/09_nave_7_dentro.jpg)<br>Dentro de la nave 7 | ![La nave 2](capturas/2026-12-29/10_nave_2_diente_de_sierra.jpg)<br>La nave 2, de diente de sierra |
+| ![La escalera del edificio E](capturas/2026-12-29/11_escalera_edificio_e.jpg)<br>La escalera del edificio E | ![El skatepark](capturas/2026-12-29/12_skatepark.jpg)<br>El skatepark de la nave 2 |
+
+### La okupa
+
+| | |
+|---|---|
+| ![El centro social](capturas/2026-12-29/13_centro_social.jpg)<br>El centro social, en las oficinas | ![Una casa de la nave 18](capturas/2026-12-29/14_casa_nave_18.jpg)<br>Una casa de la nave 18 |
+| ![Una casa de la nave 3](capturas/2026-12-29/15_casa_nave_3.jpg)<br>Una casa de la nave 3 | ![Una hoguera de noche](capturas/2026-12-29/16_hoguera_noche.jpg)<br>Una hoguera de noche |
+| ![Una farola de noche](capturas/2026-12-29/17_farola_noche.jpg)<br>Una farola en un paso entre naves | ![La nave 7 de noche](capturas/2026-12-29/18_nave_7_noche.jpg)<br>La nave 7 de noche |
+| ![Vehículos de la okupa](capturas/2026-12-29/19_vehiculos_okupa.jpg)<br>Camiones vivienda, furgonetas, una camper y una caravana, sin marcas | |
+
+### Las fiestas (primera versión)
+
+| | |
+|---|---|
+| ![Fiesta en la nave 4](capturas/2026-12-29/20_fiesta_nave_4.jpg)<br>Fiesta en la nave 4, de noche | ![El equipo en el patio](capturas/2026-12-29/21_fiesta_patio_tarde.jpg)<br>El equipo de la fiesta del patio, por la tarde |
+
+### El juego
+
+| | |
+|---|---|
+| ![El lobby](capturas/2026-12-29/22_lobby.jpg)<br>El lobby: mote, grupo y entrar solo o conectarse | ![La pausa](capturas/2026-12-29/23_pausa.jpg)<br>La pausa |
+| ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)<br>Online, de noche, con las linternas de otros jugadores (maniquíes de prueba) | |
+
+## Fuentes
+
+- Ortofotos y modelo de elevaciones del Institut Cartogràfic i Geològic de Catalunya (ICGC), de 2008 a 2012.
+- La prensa local de la época, entre otros somMollet,
+  [6/2/2009](https://www.sommollet.cat/noticia/1954/uns-joves-okupen-la-teneria-i-hi-volen-habilitar-espais-per-a-tallers).
+- Los recuerdos de quien vivió allí.
+
+## Créditos del material de terceros que sale en las capturas
+
+- Suelo y relieve de los alrededores: © Institut Cartogràfic i Geològic de Catalunya (ICGC),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Calles y edificios de alrededor: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright),
+  [ODbL](https://opendatacommons.org/licenses/odbl/).
+- Texturas: [ambientCG](https://ambientcg.com) y [Poly Haven](https://polyhaven.com), CC0.
+- Música de las fiestas, de [Freesound](https://freesound.org), CC0: gis_sweden y Doctor_Dreamchip.
+
+El resto (modelos, escenas y textos) es del proyecto. La licencia del repositorio está en [LICENSE](LICENSE); el
+material de terceros mantiene la suya.
