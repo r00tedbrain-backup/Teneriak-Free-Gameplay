@@ -4,6 +4,26 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **Lo que decide la asamblea se ve:** una fiesta grande lleva un muro de cajas más largo y más focos, y en su barra se
+  gana el doble; arreglar el bar le pone barra nueva y luces; con la cocina nueva, cocinar en el restaurante da más, y
+  el centro social estrena sofás y un proyector.
+- **Más trabajos, cada uno con su horario:** servir en el bar (de 19:00 a 4:00), cocinar en el restaurante (a mediodía
+  y por la noche), coser en el taller de ropa, estampar camisetas en la serigrafía y arreglar motores en los talleres
+  mecánicos. Cerrados salen apagados, con la hora a la que abren.
+- **La hora del mundo en pantalla,** encima de la energía, y en la pausa.
+- **Las oficinas:** las bombillas de la planta alta ya no se cuelan por el forjado a la planta baja abandonada, y hay un
+  paso, deducido, entre la planta baja de la nave 1 y la nave 19.
+
+![Una fiesta grande](capturas/2026-12-29/44_fiesta_grande_laseres.jpg)
+![La fiesta grande de la nave 4](capturas/2026-12-29/45_fiesta_grande_nave_4.jpg)
+![El bar arreglado](capturas/2026-12-29/46_bar_arreglado.jpg)
+![Sofás y proyector en el centro social](capturas/2026-12-29/47_centro_social_proyector.jpg)
+![La sala de la asamblea](capturas/2026-12-29/48_sala_asamblea.jpg)
+![La cocina nueva](capturas/2026-12-29/49_cocina_nueva.jpg)
+![El bar, cerrado](capturas/2026-12-29/50_bar_cerrado.jpg)
+![La hora en pantalla](capturas/2026-12-29/51_hora_en_pantalla.jpg)
+![El paso entre la nave 1 y la 19](capturas/2026-12-29/52_paso_nave_1_19.jpg)
+
 - **La comunidad:** con la energía que se coge bailando se trabaja sirviendo en la barra de las fiestas, y cada
   servicio suma a una caja común, que está en el centro social. En asamblea se decide en qué se gasta: una fiesta
   grande en una de las tres pistas, arreglar el bar, una cocina nueva para el restaurante, o sofás y un proyector para

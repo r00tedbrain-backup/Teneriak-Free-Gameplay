@@ -28,18 +28,19 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - el equipo se monta por partes y se enciende, y la música suena a la vez para todos;
   - quien se queda quieto en la pista baila y coge energía.
 - **La comunidad:**
-  - con la energía se trabaja, de momento sirviendo en la barra de las fiestas, y lo que se gana va a una caja común,
-    en el centro social;
-  - en asamblea, también en el centro social, se decide en qué se gasta: una fiesta grande o mejoras para el bar, el
-    restaurante y el centro social. Se vota con las teclas 1 a 4;
+  - con la energía se trabaja, cada sitio con su horario: la barra de las fiestas, el bar, el restaurante, el taller de
+    ropa, la serigrafía y los talleres mecánicos. Lo que se gana va a una caja común, en el centro social;
+  - en asamblea, también en el centro social, se decide en qué se gasta, y se ve: una fiesta grande, con más cajas y
+    más focos; una barra nueva para el bar; una cocina nueva para el restaurante, o sofás y un proyector para el centro
+    social. Se vota con las teclas 1 a 4;
+  - la hora del mundo, en pantalla, para saber qué está abierto;
   - al empezar, unas pistas cuentan cómo va: montar una fiesta, bailar, trabajar y decidir en asamblea.
 - **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
   del poble. Se ven los motes y las linternas de los demás.
 - **Lo siguiente:**
-  - los demás trabajos, cada uno con su horario: el bar, el restaurante, el taller de ropa, la serigrafía y los
-    talleres mecánicos;
-  - que se vea lo que decide la asamblea: la fiesta grande y las mejoras;
-  - los camiones y las caravanas de la okupa dentro de las naves.
+  - los camiones y las caravanas de la okupa dentro de las naves;
+  - pinchar en las fiestas: ponerse a los platos y cambiar de tema;
+  - un mapa del recinto con lo que pasa ahora: las fiestas en marcha, los trabajos abiertos y la asamblea.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
 maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
@@ -63,6 +64,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![La planta baja del edificio E](capturas/2026-12-29/33_planta_baja_e_maquinas.jpg)<br>La planta baja del edificio E, abandonada, con máquinas viejas y la escalera que sube a las oficinas | ![La planta alta del edificio E](capturas/2026-12-29/31_planta_alta_e.jpg)<br>La planta alta, la habitable, con parquet |
 | ![El taller de ropa](capturas/2026-12-29/32_taller_ropa.jpg)<br>El taller de ropa, en la planta alta de la nave 1 | ![El skatepark](capturas/2026-12-29/12_skatepark.jpg)<br>El skatepark de la nave 2 |
 | ![Máquinas de curtidos](capturas/2026-12-29/34_maquinas_curtidos.jpg)<br>Máquinas viejas de curtidos: bombo, descarnadora, prensa de pieles y mesa con caballete | ![Máquinas de textil](capturas/2026-12-29/35_maquinas_textil.jpg)<br>Y de textil: telar, máquina de coser industrial, tricotosa y bobinadora |
+| ![El paso entre la nave 1 y la 19](capturas/2026-12-29/52_paso_nave_1_19.jpg)<br>El paso entre la nave 1 y la 19, en la planta baja | |
 | ![Los comedores comunes](capturas/2026-12-29/40_planta_alta_comedores.jpg)<br>La planta alta de la nave 1, con los comedores comunes | ![La planta baja abandonada](capturas/2026-12-29/41_planta_baja_abandonada.jpg)<br>La planta baja de las oficinas, abandonada, con las máquinas en su sitio |
 
 ### La okupa
@@ -80,6 +82,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 |---|---|
 | ![Las torres de cajas](capturas/2026-12-29/25_fiesta_nave_4_torres.jpg)<br>Las torres de cajas y la cabina, en la nave 4 | ![Láseres en la nave 4](capturas/2026-12-29/26_fiesta_nave_4_laseres.jpg)<br>Láseres por encima de la pista |
 | ![La pista de la nave 4](capturas/2026-12-29/28_fiesta_nave_4_pista.jpg)<br>La pista a oscuras, con las cabezas móviles | ![La fiesta del patio](capturas/2026-12-29/27_fiesta_patio_camiones.jpg)<br>La fiesta del patio, con los camiones del equipo detrás |
+| ![Una fiesta grande](capturas/2026-12-29/44_fiesta_grande_laseres.jpg)<br>Una fiesta grande, decidida en asamblea: un muro de cajas más largo | ![La fiesta grande de la nave 4](capturas/2026-12-29/45_fiesta_grande_nave_4.jpg)<br>Más focos sobre la pista |
 
 ### La comunidad
 
@@ -87,7 +90,10 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 |---|---|
 | ![Una pista para empezar](capturas/2026-12-29/43_pista_montar.jpg)<br>Al entrar, una pista: montar una fiesta | ![Servir en la barra](capturas/2026-12-29/39_servir_barra.jpg)<br>Servir en la barra cuesta energía y llena la caja común |
 | ![El menú de la asamblea](capturas/2026-12-29/36_asamblea_menu.jpg)<br>En el centro social se convoca una asamblea: una fiesta grande o gastar la caja común | ![Votando](capturas/2026-12-29/37_asamblea_votacion.jpg)<br>Se vota con las teclas 1 a 4; gana lo que saca más votos que «no hacer nada» |
-| ![Lo que se ha decidido](capturas/2026-12-29/38_asamblea_resultado.jpg)<br>Lo que decide la asamblea se anuncia a todos | |
+| ![Lo que se ha decidido](capturas/2026-12-29/38_asamblea_resultado.jpg)<br>Lo que decide la asamblea se anuncia a todos | ![La sala de la asamblea](capturas/2026-12-29/48_sala_asamblea.jpg)<br>La sala de la asamblea, en el centro social |
+| ![El bar arreglado](capturas/2026-12-29/46_bar_arreglado.jpg)<br>El bar, arreglado con la caja común: barra nueva y luces | ![Sofás y proyector](capturas/2026-12-29/47_centro_social_proyector.jpg)<br>Sofás y un proyector para el centro social |
+| ![La cocina nueva](capturas/2026-12-29/49_cocina_nueva.jpg)<br>La cocina nueva del restaurante | ![El bar, cerrado](capturas/2026-12-29/50_bar_cerrado.jpg)<br>Cada trabajo tiene su horario: «El bar abre a las 19:00» |
+| ![La hora en pantalla](capturas/2026-12-29/51_hora_en_pantalla.jpg)<br>La hora del mundo, encima de la energía | |
 
 ### El juego
 
