@@ -15,6 +15,9 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC;
   - sus interiores, el vallado y las dos entradas;
   - alrededor, las calles, las vías con trenes de cercanías y los coches aparcados donde los enseña la ortofoto.
+- **Las oficinas,** como las recuerda quien vivió allí: se sube por la escalera de la entrada principal a la planta
+  alta, la habitable, y de ahí se pasa a la de la nave 1. La planta baja está abandonada, con máquinas viejas de
+  curtidos y de textil.
 - **La okupa:**
   - viviendas, el skatepark, el centro social y los talleres;
   - hogueras que se encienden y generadores que suenan de noche;
@@ -27,9 +30,8 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
   del poble. Se ven los motes y las linternas de los demás.
 - **Lo siguiente:**
-  - las oficinas como las recuerda quien vivió allí: se entraba por la entrada principal y se subía por la escalera a
-    la planta alta, la habitable; la de abajo estaba abandonada, con máquinas viejas de curtidos y textiles;
-  - la comunidad: trabajar en la barra de las fiestas para la caja común, y después las asambleas;
+  - la comunidad: servir en la barra de las fiestas y otros trabajos llenan una caja común, y las asambleas deciden en
+    qué se gasta;
   - los camiones y las caravanas de la okupa dentro de las naves.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
@@ -51,8 +53,9 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | | |
 |---|---|
 | ![Dentro de la nave 7](capturas/2026-12-29/09_nave_7_dentro.jpg)<br>Dentro de la nave 7 | ![La nave 2](capturas/2026-12-29/10_nave_2_diente_de_sierra.jpg)<br>La nave 2, de diente de sierra |
-| ![La planta baja del edificio E](capturas/2026-12-29/30_planta_baja_e_escalera.jpg)<br>La planta baja del edificio E, con la escalera que sube a las oficinas | ![La planta alta del edificio E](capturas/2026-12-29/31_planta_alta_e.jpg)<br>La planta alta, la habitable, con parquet |
+| ![La planta baja del edificio E](capturas/2026-12-29/33_planta_baja_e_maquinas.jpg)<br>La planta baja del edificio E, abandonada, con máquinas viejas y la escalera que sube a las oficinas | ![La planta alta del edificio E](capturas/2026-12-29/31_planta_alta_e.jpg)<br>La planta alta, la habitable, con parquet |
 | ![El taller de ropa](capturas/2026-12-29/32_taller_ropa.jpg)<br>El taller de ropa, en la planta alta de la nave 1 | ![El skatepark](capturas/2026-12-29/12_skatepark.jpg)<br>El skatepark de la nave 2 |
+| ![Máquinas de curtidos](capturas/2026-12-29/34_maquinas_curtidos.jpg)<br>Máquinas viejas de curtidos: bombo, descarnadora, prensa de pieles y mesa con caballete | ![Máquinas de textil](capturas/2026-12-29/35_maquinas_textil.jpg)<br>Y de textil: telar, máquina de coser industrial, tricotosa y bobinadora |
 
 ### La okupa
 

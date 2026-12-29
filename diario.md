@@ -4,6 +4,10 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **Las oficinas, como las recuerda quien vivió allí:** se sube por la escalera de la entrada principal a la planta
+  alta, la habitable, y de ahí se pasa a la de la nave 1. La planta baja está abandonada pero no en ruinas: cemento
+  gastado con manchas de aceite, pintura sucia, telarañas y nueve máquinas viejas de curtidos y de textil, paradas y
+  con polvo.
 - **Fiestas épicas:** torres de cajas con bocinas y conos, sin marcas; un truss con cabezas móviles que se mueven al
   ritmo del tema que suena; láseres por encima de las cabezas; la pista a oscuras, y ocho temas de techno libre. En el
   patio, los camiones del equipo detrás de las cajas.
@@ -31,6 +35,8 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
   - pasos entre naves.
 - **Lobby:** se elige mote y grupo, con La Tenería de fondo.
 
+![La planta baja del edificio E, con las máquinas](capturas/2026-12-29/33_planta_baja_e_maquinas.jpg)
+![Máquinas de curtidos](capturas/2026-12-29/34_maquinas_curtidos.jpg)
 ![Las torres de cajas](capturas/2026-12-29/25_fiesta_nave_4_torres.jpg)
 ![Láseres en la nave 4](capturas/2026-12-29/26_fiesta_nave_4_laseres.jpg)
 ![La planta baja del edificio E](capturas/2026-12-29/30_planta_baja_e_escalera.jpg)
