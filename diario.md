@@ -4,6 +4,13 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **Dentro de las naves, de noche,** ya hay menos luz que fuera: las que no tienen lámparas quedan casi a oscuras, y
+  hace falta la linterna.
+- **La linterna** ya no alumbra el cuerpo de quien la lleva.
+
+![El bar de noche](capturas/2026-12-29/65_bar_noche.jpg)
+![El skatepark de noche](capturas/2026-12-29/66_skatepark_noche.jpg)
+
 - **El cielo de noche** ya no es negro: es el de una ciudad junto a Barcelona en 2010, gris azulado, con el resplandor
   anaranjado de las farolas de sodio más fuerte hacia Barcelona y solo unas pocas estrellas.
 - **Los láseres de las fiestas,** como los haces: de día, sin humo, casi no se ven.

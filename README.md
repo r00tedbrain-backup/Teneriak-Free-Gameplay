@@ -42,14 +42,15 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - al empezar, unas pistas cuentan cómo va: montar una fiesta, bailar, trabajar y decidir en asamblea.
 - **La noche:** el cielo es el de Mollet entonces, gris azulado, con el resplandor anaranjado de las farolas hacia
   Barcelona y pocas estrellas. Se encienden las farolas y las luces de las casas y los talleres, que ya no atraviesan
-  los muros, y cada uno lleva su linterna (con la F). Para probarla sin esperar, el mundo puede empezar a cualquier hora.
+  los muros, y cada uno lleva su linterna (con la F). Dentro de las naves hay menos luz que fuera: las que no tienen
+  lámparas quedan casi a oscuras. Para probarla sin esperar, el mundo puede empezar a cualquier hora.
 - **Los pasos** suenan según lo que se pisa: cemento, asfalto, tierra, grava, hierba, madera, cerámica o metal.
 - **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
   del poble. Se ven los motes y las linternas de los demás. Si se pierde la conexión, se vuelve al menú y se explica
   por qué.
 - **Lo siguiente:**
-  - que la linterna no alumbre a través del cuerpo de quien la lleva;
-  - menos luz dentro de las naves de noche que fuera.
+  - los personajes de cada grupo, en cuanto estén sus fichas;
+  - que las sombras de las luces de noche no cuesten de más.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
 maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
@@ -65,7 +66,8 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![El recinto vallado](capturas/2026-12-29/05_aerea_recinto_vallado.jpg)<br>El recinto vallado, con Mollet alrededor | ![La chimenea](capturas/2026-12-29/06_chimenea.jpg)<br>La chimenea |
 | ![Un tren de cercanías](capturas/2026-12-29/07_tren_cercanias.jpg)<br>Un tren de cercanías delante del recinto | ![La C/ Bilbao de noche](capturas/2026-12-29/08_calle_bilbao_noche.jpg)<br>La C/ Bilbao de noche |
 | ![La entrada a las once de la noche](capturas/2026-12-29/58_noche_entrada_23h.jpg)<br>La entrada principal a las once de la noche, con las farolas | ![El cielo de noche](capturas/2026-12-29/63_cielo_noche.jpg)<br>El cielo de noche: gris azulado, con el resplandor de las farolas hacia Barcelona |
-| ![Al atardecer](capturas/2026-12-29/64_atardecer_entrada.jpg)<br>La entrada al atardecer, a las nueve menos cuarto | |
+| ![Al atardecer](capturas/2026-12-29/64_atardecer_entrada.jpg)<br>La entrada al atardecer, a las nueve menos cuarto | ![El bar de noche](capturas/2026-12-29/65_bar_noche.jpg)<br>El bar de noche, con las bombillas |
+| ![El skatepark de noche](capturas/2026-12-29/66_skatepark_noche.jpg)<br>El skatepark de la nave 2 de noche, con los fluorescentes: donde no llegan, casi a oscuras | |
 
 ### Por dentro
 
