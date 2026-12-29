@@ -4,6 +4,26 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **La comunidad:** con la energía que se coge bailando se trabaja sirviendo en la barra de las fiestas, y cada
+  servicio suma a una caja común, que está en el centro social. En asamblea se decide en qué se gasta: una fiesta
+  grande en una de las tres pistas, arreglar el bar, una cocina nueva para el restaurante, o sofás y un proyector para
+  el centro social. Se vota con las teclas 1 a 4, y gana la opción que saca más votos que «no hacer nada».
+- **Pistas para empezar:** al entrar, el juego sugiere montar una fiesta; al coger energía, trabajar, y cuando la caja
+  llega, convocar una asamblea.
+- **Online:** la asamblea funciona igual en solo que conectado. El servidor comprueba quién está en la sala, cuenta los
+  votos y reparte el resultado; se probó con 100 jugadores simulados votando sin parar.
+- **Las oficinas por dentro:** los comedores comunes, arriba, junto al centro social. Abajo, la planta abandonada, con
+  diecinueve máquinas viejas, estanterías, palés, bidones y papeles por el suelo.
+
+![El menú de la asamblea](capturas/2026-12-29/36_asamblea_menu.jpg)
+![Votando en la asamblea](capturas/2026-12-29/37_asamblea_votacion.jpg)
+![Lo que ha decidido la asamblea](capturas/2026-12-29/38_asamblea_resultado.jpg)
+![Servir en la barra](capturas/2026-12-29/39_servir_barra.jpg)
+![Una pista para empezar](capturas/2026-12-29/43_pista_montar.jpg)
+![Los comedores comunes](capturas/2026-12-29/40_planta_alta_comedores.jpg)
+![La planta baja abandonada](capturas/2026-12-29/41_planta_baja_abandonada.jpg)
+![La planta baja, hacia el sur](capturas/2026-12-29/42_planta_baja_sur.jpg)
+
 - **Las oficinas, como las recuerda quien vivió allí:** se sube por la escalera de la entrada principal a la planta
   alta, la habitable, y de ahí se pasa a la de la nave 1. La planta baja está abandonada pero no en ruinas: cemento
   gastado con manchas de aceite, pintura sucia, telarañas y nueve máquinas viejas de curtidos y de textil, paradas y
