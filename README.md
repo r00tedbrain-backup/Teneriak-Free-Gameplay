@@ -20,15 +20,17 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - hogueras que se encienden y generadores que suenan de noche;
   - lo que no se sabe con certeza va marcado como provisional.
 - **Las fiestas:**
-  - en las naves 4 y 5 y en un patio al aire libre;
+  - en las naves 4 y 5 y en un patio al aire libre, con torres de cajas, truss con cabezas móviles al ritmo de la
+    música y láseres;
   - el equipo se monta por partes y se enciende, y la música suena a la vez para todos;
   - quien se queda quieto en la pista baila y coge energía.
 - **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
   del poble. Se ven los motes y las linternas de los demás.
 - **Lo siguiente:**
-  - que las fiestas se vean épicas;
-  - los camiones y las caravanas de la okupa dentro de las naves;
-  - la comunidad: trabajos, la caja común y las asambleas.
+  - las oficinas como las recuerda quien vivió allí: se entraba por la entrada principal y se subía por la escalera a
+    la planta alta, la habitable; la de abajo estaba abandonada, con máquinas viejas de curtidos y textiles;
+  - la comunidad: trabajar en la barra de las fiestas para la caja común, y después las asambleas;
+  - los camiones y las caravanas de la okupa dentro de las naves.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
 maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
@@ -49,7 +51,8 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | | |
 |---|---|
 | ![Dentro de la nave 7](capturas/2026-12-29/09_nave_7_dentro.jpg)<br>Dentro de la nave 7 | ![La nave 2](capturas/2026-12-29/10_nave_2_diente_de_sierra.jpg)<br>La nave 2, de diente de sierra |
-| ![La escalera del edificio E](capturas/2026-12-29/11_escalera_edificio_e.jpg)<br>La escalera del edificio E | ![El skatepark](capturas/2026-12-29/12_skatepark.jpg)<br>El skatepark de la nave 2 |
+| ![La planta baja del edificio E](capturas/2026-12-29/30_planta_baja_e_escalera.jpg)<br>La planta baja del edificio E, con la escalera que sube a las oficinas | ![La planta alta del edificio E](capturas/2026-12-29/31_planta_alta_e.jpg)<br>La planta alta, la habitable, con parquet |
+| ![El taller de ropa](capturas/2026-12-29/32_taller_ropa.jpg)<br>El taller de ropa, en la planta alta de la nave 1 | ![El skatepark](capturas/2026-12-29/12_skatepark.jpg)<br>El skatepark de la nave 2 |
 
 ### La okupa
 
@@ -60,18 +63,19 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Una farola de noche](capturas/2026-12-29/17_farola_noche.jpg)<br>Una farola en un paso entre naves | ![La nave 7 de noche](capturas/2026-12-29/18_nave_7_noche.jpg)<br>La nave 7 de noche |
 | ![Vehículos de la okupa](capturas/2026-12-29/19_vehiculos_okupa.jpg)<br>Camiones vivienda, furgonetas, una camper y una caravana, sin marcas | |
 
-### Las fiestas (primera versión)
+### Las fiestas
 
 | | |
 |---|---|
-| ![Fiesta en la nave 4](capturas/2026-12-29/20_fiesta_nave_4.jpg)<br>Fiesta en la nave 4, de noche | ![El equipo en el patio](capturas/2026-12-29/21_fiesta_patio_tarde.jpg)<br>El equipo de la fiesta del patio, por la tarde |
+| ![Las torres de cajas](capturas/2026-12-29/25_fiesta_nave_4_torres.jpg)<br>Las torres de cajas y la cabina, en la nave 4 | ![Láseres en la nave 4](capturas/2026-12-29/26_fiesta_nave_4_laseres.jpg)<br>Láseres por encima de la pista |
+| ![La pista de la nave 4](capturas/2026-12-29/28_fiesta_nave_4_pista.jpg)<br>La pista a oscuras, con las cabezas móviles | ![La fiesta del patio](capturas/2026-12-29/27_fiesta_patio_camiones.jpg)<br>La fiesta del patio, con los camiones del equipo detrás |
 
 ### El juego
 
 | | |
 |---|---|
 | ![El lobby](capturas/2026-12-29/22_lobby.jpg)<br>El lobby: mote, grupo y entrar solo o conectarse | ![La pausa](capturas/2026-12-29/23_pausa.jpg)<br>La pausa |
-| ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)<br>Online, de noche, con las linternas de otros jugadores (maniquíes de prueba) | |
+| ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)<br>Online, de noche, con las linternas de otros jugadores (maniquíes de prueba) | ![La energía](capturas/2026-12-29/29_energia.jpg)<br>La barra de energía, abajo a la izquierda: sube bailando |
 
 ## Fuentes
 

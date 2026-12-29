@@ -4,7 +4,14 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
-- **Fiestas:**
+- **Fiestas épicas:** torres de cajas con bocinas y conos, sin marcas; un truss con cabezas móviles que se mueven al
+  ritmo del tema que suena; láseres por encima de las cabezas; la pista a oscuras, y ocho temas de techno libre. En el
+  patio, los camiones del equipo detrás de las cajas.
+- **Las oficinas:** parquet en los despachos y cerámica en lo demás, todo en buen estado. Quien vivió allí contó que
+  se entraba por la entrada principal y se subía por la escalera a la planta alta, la habitable, y que la de abajo
+  estaba abandonada, con máquinas viejas de curtidos y textiles: es lo siguiente.
+- **Comunidad:** trabajar en la barra de las fiestas costará energía y llenará la caja común.
+- **Fiestas, primera versión:**
   - en las naves 4 y 5 y en el patio de la depuradora, al aire libre;
   - cada parte del equipo (cajas, cabina del DJ, cables, luces y barra) se monta por separado y, con todo montado, se
     enciende;
@@ -24,7 +31,10 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
   - pasos entre naves.
 - **Lobby:** se elige mote y grupo, con La Tenería de fondo.
 
-![Fiesta en la nave 4](capturas/2026-12-29/20_fiesta_nave_4.jpg)
+![Las torres de cajas](capturas/2026-12-29/25_fiesta_nave_4_torres.jpg)
+![Láseres en la nave 4](capturas/2026-12-29/26_fiesta_nave_4_laseres.jpg)
+![La planta baja del edificio E](capturas/2026-12-29/30_planta_baja_e_escalera.jpg)
+![Fiesta en la nave 4, primera versión](capturas/2026-12-29/20_fiesta_nave_4.jpg)
 ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)
 
 ## 27 y 28/12/2026
