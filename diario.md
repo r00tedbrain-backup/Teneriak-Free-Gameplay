@@ -4,6 +4,18 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 29/12/2026
 
+- **Pinchar:** detrás de la mesa de cada fiesta, a la altura de los platos, se pincha: el cuerpo se gira hacia la
+  pista, pone las manos en los platos, mueve la cabeza al ritmo y de vez en cuando se lleva una mano a la oreja.
+  Pinchando se coge energía igual que bailando, y desde allí se puede cambiar de tema para todos, como mucho una vez
+  cada diez segundos.
+- **El mapa del recinto:** con la M, el plano de La Tenería con el norte arriba, dónde estás y lo que pasa ahora: las
+  fiestas en marcha o por montar, los trabajos abiertos y los cerrados con la hora a la que abren, y la sala de la
+  asamblea con la caja común. Pulsando un edificio sale su ficha.
+- **Si se pierde la conexión,** el juego vuelve al menú de inicio, dice por qué y deja escrita la dirección del
+  servidor para volver a entrar.
+
+![La cabina del DJ](capturas/2026-12-29/57_cabina_dj_nave_5.jpg)
+
 - **Los vehículos de la okupa:** dieciocho camiones y catorce furgonetas, autocaravanas, campers y caravanas, como los
   recuerda quien vivió allí: dentro de las naves, sobre todo en la 7 y en el norte de la 9, y en los pasillos entre
   naves. Los que son vivienda están aparcados junto a la pared, con mesa, sillas, bidones, bicicleta y tendedero

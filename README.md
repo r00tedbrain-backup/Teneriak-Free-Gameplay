@@ -28,20 +28,24 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - en las naves 4 y 5 y en un patio al aire libre, con torres de cajas, truss con cabezas móviles al ritmo de la
     música y láseres;
   - el equipo se monta por partes y se enciende, y la música suena a la vez para todos;
-  - quien se queda quieto en la pista baila y coge energía.
+  - quien se queda quieto en la pista baila y coge energía;
+  - quien se pone detrás de la mesa pincha, con las manos en los platos, coge energía igual que bailando y puede
+    cambiar de tema para todos.
 - **La comunidad:**
   - con la energía se trabaja, cada sitio con su horario: la barra de las fiestas, el bar, el restaurante, el taller de
     ropa, la serigrafía y los talleres mecánicos. Lo que se gana va a una caja común, en el centro social;
   - en asamblea, también en el centro social, se decide en qué se gasta, y se ve: una fiesta grande, con más cajas y
     más focos; una barra nueva para el bar; una cocina nueva para el restaurante, o sofás y un proyector para el centro
     social. Se vota con las teclas 1 a 4;
-  - la hora del mundo, en pantalla, para saber qué está abierto;
+  - la hora del mundo, en pantalla, para saber qué está abierto, y un mapa del recinto (con la M) con lo que pasa ahora:
+    las fiestas en marcha o por montar, los trabajos abiertos y cerrados, y la asamblea con la caja común;
   - al empezar, unas pistas cuentan cómo va: montar una fiesta, bailar, trabajar y decidir en asamblea.
 - **Online:** un servidor dedicado. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente
-  del poble. Se ven los motes y las linternas de los demás.
+  del poble. Se ven los motes y las linternas de los demás. Si se pierde la conexión, se vuelve al menú y se explica
+  por qué.
 - **Lo siguiente:**
-  - pinchar en las fiestas: ponerse a los platos y cambiar de tema;
-  - un mapa del recinto con lo que pasa ahora: las fiestas en marcha, los trabajos abiertos y la asamblea.
+  - los pasos, que suenan según lo que se pisa: cemento, asfalto, tierra, grava, madera, cerámica o metal;
+  - que la luz de cada sitio no atraviese los muros de al lado.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
 maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
@@ -86,6 +90,7 @@ maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
 | ![Las torres de cajas](capturas/2026-12-29/25_fiesta_nave_4_torres.jpg)<br>Las torres de cajas y la cabina, en la nave 4 | ![Láseres en la nave 4](capturas/2026-12-29/26_fiesta_nave_4_laseres.jpg)<br>Láseres por encima de la pista |
 | ![La pista de la nave 4](capturas/2026-12-29/28_fiesta_nave_4_pista.jpg)<br>La pista a oscuras, con las cabezas móviles | ![La fiesta del patio](capturas/2026-12-29/27_fiesta_patio_camiones.jpg)<br>La fiesta del patio, con los camiones del equipo detrás |
 | ![Una fiesta grande](capturas/2026-12-29/44_fiesta_grande_laseres.jpg)<br>Una fiesta grande, decidida en asamblea: un muro de cajas más largo | ![La fiesta grande de la nave 4](capturas/2026-12-29/45_fiesta_grande_nave_4.jpg)<br>Más focos sobre la pista |
+| ![La cabina del DJ](capturas/2026-12-29/57_cabina_dj_nave_5.jpg)<br>La cabina del DJ en la nave 5: quien se pone a los platos pincha y cambia de tema | |
 
 ### La comunidad
 
