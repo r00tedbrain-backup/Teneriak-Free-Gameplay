@@ -4,6 +4,24 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 30/12/2026
 
+- **Beta 6:** chat de voz con los que tienes cerca, un lobby nuevo para elegir el grupo y diseñar tu personaje, y los
+  vehículos giran como uno de verdad.
+- **Chat de voz:** se habla manteniendo la V («Hablar» en el móvil) y te oyen los que están a menos de unos 30 m; cada
+  voz sale de donde está quien habla. Se puede poner el micrófono abierto, bajar el volumen, silenciar a alguien o
+  apagarla. El servidor no guarda nada de lo que se dice.
+- **Lobby nuevo:** primero el grupo y después tu aspecto, a pantalla entera, con el personaje delante, que te mira y se
+  gira. Cada grupo tiene sus looks, y también se puede ir pieza a pieza: pelo, ropa, calzado, complementos y colores.
+- **Personajes:** ya no van con la cabeza caída ni con los pies hundidos en el suelo, y la ropa atraviesa mucho menos
+  el cuerpo.
+- **Conducir:** los vehículos giran sobre las ruedas de atrás, como uno de verdad.
+- **Lo próximo:** la gente anónima del recinto y más ropa de cada grupo.
+
+![El lobby: tu grupo](capturas/2026-12-30/89_lobby_tu_grupo.jpg)
+![El lobby: tu aspecto](capturas/2026-12-30/90_lobby_tu_aspecto.jpg)
+![Los looks de cada grupo](capturas/2026-12-30/91_looks_por_grupo.jpg)
+![Los ajustes del chat de voz](capturas/2026-12-30/92_chat_de_voz.jpg)
+![Hablar en el móvil](capturas/2026-12-30/93_movil_hablar.jpg)
+
 - **Beta 5:** se conducen los vehículos de la okupa, cada uno baila a su manera y, si se corta la conexión, el
   juego vuelve a entrar solo.
 - **Conducir:** 29 camiones, furgonetas, autocaravanas y campers (las caravanas no). Se cogen por la puerta del

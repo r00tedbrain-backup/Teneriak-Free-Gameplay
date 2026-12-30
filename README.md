@@ -64,15 +64,19 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **Patinar** en el skatepark de hormigón de la nave 2, también en el online.
 - **Conducir** los camiones, las furgonetas, las autocaravanas y las campers de la okupa (las caravanas no): se
   cogen por la puerta del conductor, se llevan por el recinto y se quedan donde se dejan, también para los demás.
-  Las naves con vehículos dentro tienen portones grandes, provisionales, por los que salen. De noche, la linterna
-  hace de faros.
-- **El aspecto de cada jugador,** elegido en el lobby: rastas, crestas, gorros, gafas de soldador, piercings, chaquetas
-  de cuero, cargo de camuflaje, tejanos rotos y botas, en colores normales o flúor.
+  Giran sobre las ruedas de atrás, como uno de verdad. Las naves con vehículos dentro tienen portones grandes,
+  provisionales, por los que salen. De noche, la linterna hace de faros.
+- **El aspecto de cada jugador,** en el lobby: primero se elige el grupo y después el personaje, a pantalla entera,
+  que se gira y te mira. Cada grupo tiene sus looks ya hechos, y también se puede ir pieza a pieza: rastas, crestas,
+  gorros, gafas, piercings, cadenas, chaquetas de cuero con tachuelas, sudaderas, cargo, tejanos rotos, botas y
+  zapatillas de skate, en colores normales o flúor.
+- **Chat de voz:** manteniendo la V («Hablar» en el móvil) te oyen los que están a menos de unos 30 m, y cada voz sale
+  de donde está quien habla. Se puede poner el micrófono abierto, bajar el volumen, silenciar a alguien o apagarla. El
+  servidor no guarda nada de lo que se dice.
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **Lo siguiente:**
-  - un lobby nuevo: elegir el grupo y después diseñar tu personaje, con mucha más ropa de estilo rave y ciberpunk;
-  - chat de voz, para hablar con los que tienes cerca;
-  - gente anónima de cada grupo que hace su vida por el recinto según la hora.
+  - gente anónima de cada grupo que hace su vida por el recinto según la hora;
+  - más ropa de cada grupo, más parecida a la de entonces.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. La gente que pasea es anónima: no es nadie en
 concreto. Mientras no hay fichas, las capturas enseñan un maniquí de pruebas. Ninguna persona real sale en el juego sin
@@ -141,7 +145,9 @@ su permiso.
 
 | | |
 |---|---|
-| ![El lobby](capturas/2026-12-29/22_lobby.jpg)<br>El lobby: mote, grupo y entrar solo o conectarse | ![La pausa](capturas/2026-12-29/23_pausa.jpg)<br>La pausa |
+| ![El lobby: tu grupo](capturas/2026-12-30/89_lobby_tu_grupo.jpg)<br>El lobby: primero se elige el grupo | ![El lobby: tu aspecto](capturas/2026-12-30/90_lobby_tu_aspecto.jpg)<br>Después, tu aspecto: un look de tu grupo o pieza a pieza, con el personaje delante |
+| ![Los looks de cada grupo](capturas/2026-12-30/91_looks_por_grupo.jpg)<br>Los looks de cada grupo, provisionales hasta ver fotos de entonces | ![La pausa](capturas/2026-12-29/23_pausa.jpg)<br>La pausa |
+| ![El chat de voz](capturas/2026-12-30/92_chat_de_voz.jpg)<br>Los ajustes del chat de voz, en la pausa: mantener la V o micrófono abierto, el volumen y silenciar a alguien | ![Hablar en el móvil](capturas/2026-12-30/93_movil_hablar.jpg)<br>En el móvil, «Hablar» mientras se mantiene, y arriba quién habla (robots de prueba) |
 | ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)<br>Online, de noche, con las linternas de otros jugadores (maniquíes de prueba) | ![La energía](capturas/2026-12-29/29_energia.jpg)<br>La barra de energía, abajo a la izquierda: sube bailando |
 | ![Jugar online](capturas/2026-12-29/67_jugar_online.jpg)<br>«Jugar online», con cuántos hay conectados | ![Quién está conectado](capturas/2026-12-29/68_quien_esta_conectado.jpg)<br>Manteniendo el Tab, quién está conectado y de qué grupo es |
 | ![El chat](capturas/2026-12-29/69_chat.jpg)<br>El chat, con la T | ![En el móvil](capturas/2026-12-29/73_movil_controles.jpg)<br>En el móvil: joystick a la izquierda, mirar con el dedo a la derecha y botones |
