@@ -9,7 +9,7 @@ Blender, con aspecto realista.
 
 Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarrollo va en un repositorio privado.
 
-## Cómo va (30/12/2026)
+## Cómo va (31/12/2026)
 
 - **El recinto:**
   - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC;
@@ -29,10 +29,10 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - en las naves 4 y 5 y en un patio al aire libre, con torres de cajas, truss con cabezas móviles al ritmo de la
     música y láseres;
   - el equipo se monta por partes y se enciende, y la música suena a la vez para todos;
-  - quien se queda quieto en la pista baila, cada uno a su manera (cinco bailes que van cambiando), y coge
-    energía;
-  - quien se pone detrás de la mesa pincha, con las manos en los platos, coge energía igual que bailando y puede
-    cambiar de tema para todos.
+  - quien se queda quieto en la pista baila a tiempo con la música, cada uno a su manera (cinco bailes que van
+    cambiando), y coge energía;
+  - quien se pone detrás de la mesa pincha, con las manos en los platos y cabeceando a tiempo, coge energía igual que
+    bailando y puede cambiar de tema para todos.
 - **La comunidad:**
   - con la energía se trabaja, cada sitio con su horario: la barra de las fiestas, el bar, el restaurante, el taller de
     ropa, la serigrafía y los talleres mecánicos. Lo que se gana va a una caja común, en el centro social;
@@ -51,7 +51,7 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **Los pasos** suenan según lo que se pisa: cemento, asfalto, tierra, grava, hierba, madera, cerámica o metal.
 - **Online:** un servidor en internet, siempre encendido. En el menú, «Jugar online» dice cuántos hay conectados, sin
   escribir ninguna dirección. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente del
-  poble. Se ven los motes y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
+  poble. Se ven los motes de los más cercanos y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
   quién está conectado. Si se corta la conexión, el juego vuelve a entrar solo y apareces donde estabas; si en un
   minuto no lo consigue, se vuelve al menú y se explica por qué. Caben unas 100 personas a la vez: los cuerpos de
   los demás se simplifican con la distancia.
@@ -75,6 +75,7 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   servidor no guarda nada de lo que se dice.
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **Lo siguiente:**
+  - ojos de verdad en las caras;
   - gente anónima de cada grupo que hace su vida por el recinto según la hora;
   - más ropa de cada grupo, más parecida a la de entonces.
 
@@ -127,6 +128,7 @@ su permiso.
 | ![La pista de la nave 4](capturas/2026-12-29/28_fiesta_nave_4_pista.jpg)<br>La pista a oscuras, con las cabezas móviles | ![La fiesta del patio](capturas/2026-12-29/27_fiesta_patio_camiones.jpg)<br>La fiesta del patio, con los camiones del equipo detrás |
 | ![Una fiesta grande](capturas/2026-12-29/44_fiesta_grande_laseres.jpg)<br>Una fiesta grande, decidida en asamblea: un muro de cajas más largo | ![La fiesta grande de la nave 4](capturas/2026-12-29/45_fiesta_grande_nave_4.jpg)<br>Más focos sobre la pista |
 | ![La cabina del DJ](capturas/2026-12-29/57_cabina_dj_nave_5.jpg)<br>La cabina del DJ en la nave 5: quien se pone a los platos pincha y cambia de tema | ![Los haces de noche](capturas/2026-12-29/59_haces_nave_4_noche.jpg)<br>Los haces de las cabezas móviles, de noche; de día, sin humo, casi no se ven |
+| ![La pista de la nave 4 de noche](capturas/2026-12-31/94_nave_4_pista_noche.jpg)<br>La pista de la nave 4 a medianoche, con un baño de luz violeta y naranja | ![Desde la cabina](capturas/2026-12-31/95_nave_4_cabina_noche.jpg)<br>La nave 4 desde la cabina del DJ |
 
 ### La comunidad
 
@@ -155,6 +157,8 @@ su permiso.
 | ![Cómo se juega](capturas/2026-12-30/77_como_se_juega.jpg)<br>«Cómo se juega», en la pausa | ![Cien bailando](capturas/2026-12-30/79_cien_bailando.jpg)<br>Cien maniquíes de prueba bailando en la nave 4, para medir lo que cuestan 100 jugadores |
 | ![Conducir](capturas/2026-12-30/85_conducir_furgoneta.jpg)<br>Conducir una furgoneta dentro de una nave; con la Q te bajas | ![Los portones de la nave 10](capturas/2026-12-30/86_portones_nave_10.jpg)<br>Los portones de la nave 10, provisionales, por los que salen los vehículos |
 | ![La nave 7](capturas/2026-12-30/87_nave_7_pasillo.jpg)<br>La nave 7, con un pasillo libre por el medio para sacar los camiones | ![Bailes](capturas/2026-12-30/88_bailes.jpg)<br>En la pista, cada uno baila a su manera (maniquíes de prueba) |
+| ![Los motes con mucha gente](capturas/2026-12-31/96_motes_con_gente.jpg)<br>Con cien en la pista, solo se ven los motes de los más cercanos (cuerpos de prueba) | ![Las ciberrastas de noche](capturas/2026-12-31/97_ciberrastas_noche.jpg)<br>Las ciberrastas, de noche: los anillos brillan en el color del pelo |
+| ![Los raveros de noche](capturas/2026-12-31/98_raveros_noche.jpg)<br>Los looks de los raveros, de noche: lo flúor brilla en el color que se elige (provisionales) | |
 
 ## Fuentes
 

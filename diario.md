@@ -2,6 +2,26 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 31/12/2026
+
+- **Beta 7:** en las fiestas se baila a tiempo con la música, la nave 4 tiene más luz y los motes se leen aunque haya
+  mucha gente.
+- **Bailar a tiempo:** la gente de la pista baila al ritmo del tema que suena, cada uno con su baile y unos pasos
+  desfasado de los demás, y quien pincha cabecea a tiempo. Cuando cambia el tema, cogen el ritmo nuevo enseguida.
+- **La nave 4 de noche:** la pista tiene un baño de luz violeta y naranja, y se ve a la gente bailando. En el móvil, los
+  láseres se ven como líneas seguidas.
+- **Lo que brilla de noche** (los neones, el chaleco flúor y los anillos de las ciberrastas) brilla en el color que se
+  elige.
+- **Los motes:** con mucha gente se ven los de los más cercanos, y se leen.
+- **La cámara,** pegada a una pared, ya no se mete dentro de la cabeza del personaje.
+- **Lo próximo:** ojos de verdad en las caras, la gente anónima del recinto y más ropa de cada grupo.
+
+![La pista de la nave 4 de noche, con luz violeta y naranja](capturas/2026-12-31/94_nave_4_pista_noche.jpg)
+![La nave 4 desde la cabina del DJ](capturas/2026-12-31/95_nave_4_cabina_noche.jpg)
+![Con cien en la pista, solo los motes de los más cercanos](capturas/2026-12-31/96_motes_con_gente.jpg)
+![Las ciberrastas de noche, que brillan en el color del pelo](capturas/2026-12-31/97_ciberrastas_noche.jpg)
+![Los looks de los raveros, de noche](capturas/2026-12-31/98_raveros_noche.jpg)
+
 ## 30/12/2026
 
 - **Beta 6:** chat de voz con los que tienes cerca, un lobby nuevo para elegir el grupo y diseñar tu personaje, y los
