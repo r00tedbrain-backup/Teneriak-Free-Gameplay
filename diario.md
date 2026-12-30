@@ -4,6 +4,23 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 30/12/2026
 
+- **Beta 5:** se conducen los vehículos de la okupa, cada uno baila a su manera y, si se corta la conexión, el
+  juego vuelve a entrar solo.
+- **Conducir:** 29 camiones, furgonetas, autocaravanas y campers (las caravanas no). Se cogen por la puerta del
+  conductor y se quedan donde se dejan, también para los demás y aunque se apague el servidor. Solo dentro del
+  recinto. De noche, la linterna alumbra como unos faros.
+- **Portones:** las naves con vehículos dentro tienen portones grandes, provisionales hasta saber cómo eran, por
+  los que salen conduciendo. En la nave 7 queda un pasillo libre por el medio.
+- **Bailes:** cinco, y cada uno cambia de baile de vez en cuando. Todos ven bailar a cada uno igual.
+- **En el móvil,** los edificios pesan menos y la descarga es más pequeña.
+- **Lo próximo:** un lobby nuevo (elegir el grupo y después diseñar tu personaje, con mucha más ropa de estilo
+  rave y ciberpunk), chat de voz con los que tienes cerca y la gente anónima del recinto.
+
+![Conducir una furgoneta](capturas/2026-12-30/85_conducir_furgoneta.jpg)
+![Los portones de la nave 10](capturas/2026-12-30/86_portones_nave_10.jpg)
+![La nave 7, con el pasillo libre](capturas/2026-12-30/87_nave_7_pasillo.jpg)
+![Bailes en la nave 4](capturas/2026-12-30/88_bailes.jpg)
+
 - **Beta 4:** ya se puede patinar y cada uno elige su aspecto en el lobby. En el ordenador, la calidad gráfica se
   puede bajar para que vaya fluido en ordenadores flojos.
 - **Patinar:** en el skatepark de hormigón de la nave 2 (half, quarter y rampa) se coge un monopatín de un palé. Se

@@ -29,7 +29,8 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   - en las naves 4 y 5 y en un patio al aire libre, con torres de cajas, truss con cabezas móviles al ritmo de la
     música y láseres;
   - el equipo se monta por partes y se enciende, y la música suena a la vez para todos;
-  - quien se queda quieto en la pista baila y coge energía;
+  - quien se queda quieto en la pista baila, cada uno a su manera (cinco bailes que van cambiando), y coge
+    energía;
   - quien se pone detrás de la mesa pincha, con las manos en los platos, coge energía igual que bailando y puede
     cambiar de tema para todos.
 - **La comunidad:**
@@ -51,8 +52,9 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **Online:** un servidor en internet, siempre encendido. En el menú, «Jugar online» dice cuántos hay conectados, sin
   escribir ninguna dirección. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente del
   poble. Se ven los motes y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
-  quién está conectado. Si se pierde la conexión, se vuelve al menú y se explica por qué. Caben unas 100 personas a
-  la vez: los cuerpos de los demás se simplifican con la distancia.
+  quién está conectado. Si se corta la conexión, el juego vuelve a entrar solo y apareces donde estabas; si en un
+  minuto no lo consigue, se vuelve al menú y se explica por qué. Caben unas 100 personas a la vez: los cuerpos de
+  los demás se simplifican con la distancia.
 - **En el móvil:** la beta 3, del 30/12/2026, es la primera para Android e iPhone, en el mismo mundo que el ordenador,
   con controles táctiles: un joystick, mirar con el dedo y botones. De momento la prueban unos amigos.
 - **«Cómo se juega»,** en el menú de inicio y en la pausa, cuenta lo que se puede hacer, con las teclas o con los
@@ -60,13 +62,17 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **La fachada de la C/ Bilbao** lleva su reloj y los rótulos de la fábrica, y la nave principal y las oficinas, su
   estructura según el catálogo de patrimonio de Mollet: pilares de fundición y vigas de celosía de acero.
 - **Patinar** en el skatepark de hormigón de la nave 2, también en el online.
+- **Conducir** los camiones, las furgonetas, las autocaravanas y las campers de la okupa (las caravanas no): se
+  cogen por la puerta del conductor, se llevan por el recinto y se quedan donde se dejan, también para los demás.
+  Las naves con vehículos dentro tienen portones grandes, provisionales, por los que salen. De noche, la linterna
+  hace de faros.
 - **El aspecto de cada jugador,** elegido en el lobby: rastas, crestas, gorros, gafas de soldador, piercings, chaquetas
   de cuero, cargo de camuflaje, tejanos rotos y botas, en colores normales o flúor.
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **Lo siguiente:**
-  - gente anónima de cada grupo que hace su vida por el recinto según la hora;
-  - bailes distintos en las fiestas;
-  - conducir los camiones y las furgonetas de la okupa.
+  - un lobby nuevo: elegir el grupo y después diseñar tu personaje, con mucha más ropa de estilo rave y ciberpunk;
+  - chat de voz, para hablar con los que tienes cerca;
+  - gente anónima de cada grupo que hace su vida por el recinto según la hora.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. La gente que pasea es anónima: no es nadie en
 concreto. Mientras no hay fichas, las capturas enseñan un maniquí de pruebas. Ninguna persona real sale en el juego sin
@@ -141,6 +147,8 @@ su permiso.
 | ![El chat](capturas/2026-12-29/69_chat.jpg)<br>El chat, con la T | ![En el móvil](capturas/2026-12-29/73_movil_controles.jpg)<br>En el móvil: joystick a la izquierda, mirar con el dedo a la derecha y botones |
 | ![Un minijuego en el móvil](capturas/2026-12-29/74_movil_minijuego.jpg)<br>Los minijuegos, con botones para el dedo | ![Bienvenida en el móvil](capturas/2026-12-30/78_movil_bienvenida.jpg)<br>La primera vez, una tarjeta dice dónde está «Cómo se juega» |
 | ![Cómo se juega](capturas/2026-12-30/77_como_se_juega.jpg)<br>«Cómo se juega», en la pausa | ![Cien bailando](capturas/2026-12-30/79_cien_bailando.jpg)<br>Cien maniquíes de prueba bailando en la nave 4, para medir lo que cuestan 100 jugadores |
+| ![Conducir](capturas/2026-12-30/85_conducir_furgoneta.jpg)<br>Conducir una furgoneta dentro de una nave; con la Q te bajas | ![Los portones de la nave 10](capturas/2026-12-30/86_portones_nave_10.jpg)<br>Los portones de la nave 10, provisionales, por los que salen los vehículos |
+| ![La nave 7](capturas/2026-12-30/87_nave_7_pasillo.jpg)<br>La nave 7, con un pasillo libre por el medio para sacar los camiones | ![Bailes](capturas/2026-12-30/88_bailes.jpg)<br>En la pista, cada uno baila a su manera (maniquíes de prueba) |
 
 ## Fuentes
 
@@ -169,7 +177,8 @@ su permiso.
     ([1](https://freesound.org/s/233601/) y [2](https://freesound.org/s/219877/)) y
     [dobroide](https://freesound.org/s/504677/);
   - CC0: Yoyodaman234, keweldog, spirit.zip, HECKFRICKER, jameswrowles, be_a_hero_not_a_patriot, brittmosel, kyles,
-    SuperStudioBR, florianreichelt, aglinder, Nox_Sound, Fission9, SpliceSound y Phil25.
+    SuperStudioBR, florianreichelt, aglinder, Nox_Sound, Fission9, SpliceSound, Phil25 y
+    [qubodup](https://freesound.org/s/187564/) (el motor de los vehículos).
 
 El resto (modelos, escenas y textos) es del proyecto. La licencia del repositorio está en [LICENSE](LICENSE); el
 material de terceros mantiene la suya.
