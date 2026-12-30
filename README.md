@@ -59,10 +59,13 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   botones del móvil.
 - **La fachada de la C/ Bilbao** lleva su reloj y los rótulos de la fábrica, y la nave principal y las oficinas, su
   estructura según el catálogo de patrimonio de Mollet: pilares de fundición y vigas de celosía de acero.
+- **Patinar** en el skatepark de hormigón de la nave 2, también en el online.
+- **El aspecto de cada jugador,** elegido en el lobby: rastas, crestas, gorros, gafas de soldador, piercings, chaquetas
+  de cuero, cargo de camuflaje, tejanos rotos y botas, en colores normales o flúor.
+- **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **Lo siguiente:**
-  - patinar en el skatepark: el monopatín ya funciona en una pista de pruebas;
-  - el aspecto de cada jugador, elegido en el lobby (rastas, ropa ancha, colores flúor…);
   - gente anónima de cada grupo que hace su vida por el recinto según la hora;
+  - bailes distintos en las fiestas;
   - conducir los camiones y las furgonetas de la okupa.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. La gente que pasea es anónima: no es nadie en

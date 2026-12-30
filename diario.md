@@ -4,6 +4,20 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 30/12/2026
 
+- **Beta 4:** ya se puede patinar y cada uno elige su aspecto en el lobby. En el ordenador, la calidad gráfica se
+  puede bajar para que vaya fluido en ordenadores flojos.
+- **Patinar:** en el skatepark de hormigón de la nave 2 (half, quarter y rampa) se coge un monopatín de un palé. Se
+  empuja, se frena, se gira, se salta y se sube por las rampas, también en el online.
+- **Tu aspecto:** el pelo (rapado, corto, cresta, coleta, rastas o ciberrastas), gorros, gorras, gafas de soldador,
+  piercings, cadenas y collares de pinchos, chaquetas de cuero y tejanas, sudaderas, cargo de camuflaje, tejanos rotos y
+  botas, en colores normales o flúor. Los demás jugadores te ven así.
+- **Lo próximo:** gente anónima que hace su vida por el recinto según la hora (sentada, en la barra, trabajando o
+  durmiendo), bailes distintos en las fiestas y conducir los camiones y las furgonetas.
+
+![El skatepark de la nave 2](capturas/2026-12-30/82_skatepark_half.jpg)
+![Tu aspecto, en el lobby](capturas/2026-12-30/83_tu_aspecto.jpg)
+![Aspectos de la gente](capturas/2026-12-30/84_aspectos.jpg)
+
 - **Beta 3:** la primera versión para el móvil, en Android e iPhone, en el mismo mundo que el ordenador. De momento la
   prueban unos amigos.
 - **«Cómo se juega»:** en el menú de inicio y en la pausa, lo que se puede hacer: moverse, la energía, las fiestas, los
