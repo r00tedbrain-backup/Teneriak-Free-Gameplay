@@ -11,12 +11,19 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
   los botones en el móvil. La primera vez que se entra, una tarjeta dice dónde está.
 - **Cien a la vista:** los cuerpos de los demás jugadores se simplifican con la distancia (animación, malla y sombra).
   Con 100 bailando en la nave 4, un tercio menos de polígonos.
-- **Lo próximo:** patinar, y la estructura de la nave principal y de las oficinas según la ficha del catálogo de
-  patrimonio de Mollet: pilares de fundición y vigas de celosía de acero.
+- **La fachada de la C/ Bilbao:** el frontón central, con su reloj y los rótulos de la fábrica, y la estructura de la
+  nave principal y de las oficinas según la ficha del catálogo de patrimonio de Mollet: pilares de fundición y vigas de
+  celosía de acero. Las hierbas de los patios ya no salen en filas.
+- **Patinar:** el monopatín ya funciona en una pista de pruebas: empujar, frenar, girar, el ollie y subir por el half.
+  Falta llevarlo al skatepark de la nave 2 y al juego online.
+- **En marcha, el aspecto de cada uno:** rastas, pelo corto o rapado, sudaderas y pantalones anchos, en colores
+  normales o flúor. Cada jugador lo elegirá en el lobby, y también vestirá a la gente que pasea por el recinto.
 
 ![Cómo se juega](capturas/2026-12-30/77_como_se_juega.jpg)
 ![Bienvenida en el móvil](capturas/2026-12-30/78_movil_bienvenida.jpg)
 ![Cien bailando](capturas/2026-12-30/79_cien_bailando.jpg)
+![La fachada de la C/ Bilbao, con el reloj](capturas/2026-12-30/80_fachada_bilbao_reloj.jpg)
+![Primeros aspectos: rastas y ropa ancha](capturas/2026-12-30/81_aspecto_rastas.jpg)
 
 ## 29/12/2026
 

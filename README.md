@@ -57,14 +57,17 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
   con controles táctiles: un joystick, mirar con el dedo y botones. De momento la prueban unos amigos.
 - **«Cómo se juega»,** en el menú de inicio y en la pausa, cuenta lo que se puede hacer, con las teclas o con los
   botones del móvil.
+- **La fachada de la C/ Bilbao** lleva su reloj y los rótulos de la fábrica, y la nave principal y las oficinas, su
+  estructura según el catálogo de patrimonio de Mollet: pilares de fundición y vigas de celosía de acero.
 - **Lo siguiente:**
-  - los personajes de cada grupo, en cuanto estén sus fichas;
-  - patinar en el skatepark;
-  - la estructura de la nave principal y de las oficinas según el catálogo de patrimonio de Mollet: pilares de
-    fundición y vigas de celosía de acero.
+  - patinar en el skatepark: el monopatín ya funciona en una pista de pruebas;
+  - el aspecto de cada jugador, elegido en el lobby (rastas, ropa ancha, colores flúor…);
+  - gente anónima de cada grupo que hace su vida por el recinto según la hora;
+  - conducir los camiones y las furgonetas de la okupa.
 
-**Personajes:** cada uno sale de una ficha que valida quien vivió allí. Mientras no hay fichas, las capturas enseñan un
-maniquí de pruebas. Ninguna persona real sale en el juego sin su permiso.
+**Personajes:** cada uno sale de una ficha que valida quien vivió allí. La gente que pasea es anónima: no es nadie en
+concreto. Mientras no hay fichas, las capturas enseñan un maniquí de pruebas. Ninguna persona real sale en el juego sin
+su permiso.
 
 ## Capturas
 
