@@ -158,6 +158,8 @@ su permiso.
   [ODbL](https://opendatacommons.org/licenses/odbl/).
 - Texturas: [ambientCG](https://ambientcg.com), CC0. Muebles, barriles y otros objetos, con sus texturas:
   [Poly Haven](https://polyhaven.com), CC0.
+- Personas: cuerpo base de [MakeHuman](http://www.makehumancommunity.org) y MPFB, CC0; animaciones de
+  [Quaternius](https://quaternius.com), CC0.
 - Perros: «German Shepherd» y «Labrador Retriever», de [vinish.dev](https://vinish.dev/free-3d-models/),
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). En el juego van decimados (con menos triángulos).
 - Música de las fiestas, de [Freesound](https://freesound.org), CC0: gis_sweden y Doctor_Dreamchip.
