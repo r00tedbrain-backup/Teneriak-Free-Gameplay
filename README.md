@@ -52,8 +52,8 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **Online:** un servidor en internet, siempre encendido. En el menú, «Jugar online» dice cuántos hay conectados, sin
   escribir ninguna dirección. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente del
   poble. Se ven los motes de los más cercanos y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
-  quién está conectado. Si se corta la conexión, el juego vuelve a entrar solo y apareces donde estabas; si en un
-  minuto no lo consigue, se vuelve al menú y se explica por qué. Caben unas 100 personas a la vez: los cuerpos de
+  quién está conectado. Una racha de mala conexión no te echa. Si se corta de verdad, el juego vuelve a entrar solo y
+  apareces donde estabas; si en un minuto no lo consigue, se vuelve al menú y se explica por qué. Caben unas 100 personas a la vez: los cuerpos de
   los demás se simplifican con la distancia.
 - **En el móvil:** la beta 3, del 30/12/2026, es la primera para Android e iPhone, en el mismo mundo que el ordenador,
   con controles táctiles: un joystick, mirar con el dedo y botones. De momento la prueban unos amigos.
@@ -69,13 +69,13 @@ Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarro
 - **El aspecto de cada jugador,** en el lobby: primero se elige el grupo y después el personaje, a pantalla entera,
   que se gira y te mira. Cada grupo tiene sus looks ya hechos, y también se puede ir pieza a pieza: rastas, crestas,
   gorros, gafas, piercings, cadenas, chaquetas de cuero con tachuelas, sudaderas, cargo, tejanos rotos, botas y
-  zapatillas de skate, en colores normales o flúor.
+  zapatillas de skate, en colores normales o flúor. Los ojos tienen el blanco, el iris y la pupila; el iris es marrón,
+  de un tono que va con la piel.
 - **Chat de voz:** manteniendo la V («Hablar» en el móvil) te oyen los que están a menos de unos 30 m, y cada voz sale
   de donde está quien habla. Se puede poner el micrófono abierto, bajar el volumen, silenciar a alguien o apagarla. El
   servidor no guarda nada de lo que se dice.
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **Lo siguiente:**
-  - ojos de verdad en las caras;
   - gente anónima de cada grupo que hace su vida por el recinto según la hora;
   - más ropa de cada grupo, más parecida a la de entonces.
 
@@ -158,7 +158,9 @@ su permiso.
 | ![Conducir](capturas/2026-12-30/85_conducir_furgoneta.jpg)<br>Conducir una furgoneta dentro de una nave; con la Q te bajas | ![Los portones de la nave 10](capturas/2026-12-30/86_portones_nave_10.jpg)<br>Los portones de la nave 10, provisionales, por los que salen los vehículos |
 | ![La nave 7](capturas/2026-12-30/87_nave_7_pasillo.jpg)<br>La nave 7, con un pasillo libre por el medio para sacar los camiones | ![Bailes](capturas/2026-12-30/88_bailes.jpg)<br>En la pista, cada uno baila a su manera (maniquíes de prueba) |
 | ![Los motes con mucha gente](capturas/2026-12-31/96_motes_con_gente.jpg)<br>Con cien en la pista, solo se ven los motes de los más cercanos (cuerpos de prueba) | ![Las ciberrastas de noche](capturas/2026-12-31/97_ciberrastas_noche.jpg)<br>Las ciberrastas, de noche: los anillos brillan en el color del pelo |
-| ![Los raveros de noche](capturas/2026-12-31/98_raveros_noche.jpg)<br>Los looks de los raveros, de noche: lo flúor brilla en el color que se elige (provisionales) | |
+| ![Los raveros de noche](capturas/2026-12-31/98_raveros_noche.jpg)<br>Los looks de los raveros, de noche: lo flúor brilla en el color que se elige (provisionales) | ![Los ojos, de frente](capturas/2026-12-31/99_ojos_de_frente.jpg)<br>Los ojos: el blanco, el iris y la pupila (aspectos de prueba) |
+| ![Los ojos, de tres cuartos](capturas/2026-12-31/100_ojos_de_tres_cuartos.jpg)<br>De tres cuartos | ![Los ojos, con la piel clara](capturas/2026-12-31/101_ojos_piel_clara.jpg)<br>El iris va con la piel: más claro con la piel clara |
+| ![Los ojos, de noche](capturas/2026-12-31/102_ojos_de_noche.jpg)<br>De noche | |
 
 ## Fuentes
 

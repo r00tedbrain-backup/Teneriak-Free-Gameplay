@@ -4,6 +4,21 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
 ## 31/12/2026
 
+- **Beta 8:** los personajes tienen ojos de verdad, y la conexión aguanta mucho mejor.
+- **Ojos:** el blanco, el iris y la pupila, con la línea de las pestañas; antes parecía que iban con los ojos cerrados.
+  El iris es marrón, de un tono que va con el color de piel que se elige.
+- **La conexión:** una racha de mala conexión ya no echa a nadie, y al entrar, el juego espera hasta 10 segundos a que
+  el servidor le deje pasar. Con cien robots de prueba entrando a la vez, entran todos, y con cien andando el servidor
+  sigue a su ritmo.
+- **El recinto:** los talleres, el bar y el restaurante solo encienden sus luces de noche y mientras están abiertos, y
+  la barra del bar está del derecho, con el frente hacia la sala.
+- **Lo próximo:** la gente anónima del recinto y más ropa de cada grupo.
+
+![Los ojos, de frente](capturas/2026-12-31/99_ojos_de_frente.jpg)
+![Los ojos, de tres cuartos](capturas/2026-12-31/100_ojos_de_tres_cuartos.jpg)
+![Los ojos, con la piel clara](capturas/2026-12-31/101_ojos_piel_clara.jpg)
+![Los ojos, de noche](capturas/2026-12-31/102_ojos_de_noche.jpg)
+
 - **Beta 7:** en las fiestas se baila a tiempo con la música, la nave 4 tiene más luz y los motes se leen aunque haya
   mucha gente.
 - **Bailar a tiempo:** la gente de la pista baila al ritmo del tema que suena, cada uno con su baile y unos pasos
