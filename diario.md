@@ -2,6 +2,21 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 31/12/2026, por la noche
+
+- **La gente del recinto:** gente anónima de cada grupo que hace su vida según la hora: charlan mirándose, se sientan,
+  beben en la barra y bailan en las fiestas, y si ningún jugador pincha, pincha uno de ellos. No son nadie en concreto.
+  Cerca hay como mucho 40 (16 en el móvil), y menos cuantos más jugadores hay alrededor.
+- **Los perros:** tres van con un punki, lo siguen y se sientan a su lado cuando se para. Todos ladran a los jugadores
+  que se acercan, unas cuantas veces, y luego se quedan mirando.
+- **La prueba cerrada de Google Play,** aprobada: el juego ya se puede instalar desde Google Play con una invitación.
+- **Lo próximo (beta 10):** votar en las fiestas el tema que pone el DJ, los edificios corregidos con el Catastro de
+  2010, la puerta principal de la C/ Indústria con la pasarela del Besòs y los primeros grafitis que había entonces.
+
+![La gente en una fiesta, de noche](capturas/2026-12-31/112_gente_fiesta_noche.jpg)
+![La gente en un patio, por la tarde](capturas/2026-12-31/113_gente_patio_tarde.jpg)
+![Un punki con su perro](capturas/2026-12-31/114_punki_con_perro.jpg)
+
 ## 31/12/2026, por la tarde
 
 - **Beta 9:** el chat de voz arreglado, un minimapa siempre a la vista y la forma de denunciar a quien no cumple las

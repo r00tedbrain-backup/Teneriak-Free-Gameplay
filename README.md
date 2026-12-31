@@ -83,7 +83,7 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **Lo siguiente:**
   - la gente anónima de cada grupo, que hace su vida por el recinto según la hora (ya hecha: va en la beta 10);
-  - los perros que siguen a los punkis y ladran a quien se acerca;
+  - los perros que siguen a los punkis y ladran a quien se acerca (ya hechos: van en la beta 10);
   - votar en las fiestas el tema que pone el DJ;
   - la puerta principal de la C/ Indústria y la pasarela del Besòs;
   - más ropa de cada grupo, más parecida a la de entonces.
