@@ -2,6 +2,31 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 1/1/2027, de madrugada
+
+- **Beta 10:** el recinto corregido con el Catastro de 2010, sus entradas como eran, la rave de la nave 4 siempre en
+  marcha y más gente por el recinto. Sale para el ordenador, Android e iPhone.
+- **El recinto, con el Catastro:** los edificios, el vallado y las aceras, recolocados con las huellas del Catastro de
+  2010 y comprobados con el LiDAR del mismo verano.
+- **Las entradas:** el portón verde corredero de la entrada principal, en la C/ Indústria, con su puerta pequeña; la
+  puerta verde de la casa de los punkis, entre pilares de ladrillo; y la cancela de hierro de la esquina de las
+  oficinas, que se abre y se cierra.
+- **La C/ Indústria,** adoquinada, y la pasarela del Besòs entera, con el río debajo.
+- **La rave de la nave 4,** siempre en marcha, de día y de noche, con su DJ, gente bailando y la barra abierta. De
+  día va menos gente; por la noche se llena.
+- **Más gente:** de día hay el doble, 60 entre raveros, punkis, skaters y gente del pueblo, con más variedad de ropa
+  y de pelo.
+- **Pedir canciones al DJ:** en cada fiesta, quien está en la pista vota el tema siguiente, y al acabar el que suena se
+  pone el más votado.
+- **Los grafitis** que había entonces, sacados de un vídeo de la época con permiso de quien lo grabó. Los que no se
+  sabe en qué pared estaban van, de momento, en paredes que encajan con el vídeo.
+
+![La rave de la nave 4, de noche](capturas/2027-01-01/115_rave_noche.jpg)
+![La rave de la nave 4, de día](capturas/2027-01-01/116_rave_dia.jpg)
+![La entrada principal, en la C/ Indústria](capturas/2027-01-01/117_entrada_principal.jpg)
+![La cancela de las oficinas, abierta](capturas/2027-01-01/118_cancela_oficinas.jpg)
+![La pasarela del Besòs](capturas/2027-01-01/119_pasarela_besos.jpg)
+
 ## 31/12/2026, por la noche
 
 - **La gente del recinto:** gente anónima de cada grupo que hace su vida según la hora: charlan mirándose, se sientan,

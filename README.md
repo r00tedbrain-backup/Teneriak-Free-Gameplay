@@ -10,15 +10,16 @@ Blender, con aspecto realista.
 Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarrollo va en un repositorio privado. La
 política de privacidad del juego está en [privacidad.md](privacidad.md).
 
-## Cómo va (31/12/2026)
+## Cómo va (1/1/2027)
 
 - **El recinto:**
-  - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC, y a su altura, con la
-    forma de sus cubiertas, medida con el LiDAR de julio de 2010;
-  - sus interiores, el vallado y las dos entradas;
+  - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC y corregidos con el
+    Catastro de 2010, y a su altura, con la forma de sus cubiertas, medida con el LiDAR de julio de 2010;
+  - sus interiores y el vallado, con el portón verde de la entrada principal en la C/ Indústria, la cancela de la
+    esquina de las oficinas, que se abre y se cierra, y la pasarela del Besòs;
   - alrededor, las calles con sus marcas, señales y árboles, las vías con trenes de cercanías y los coches aparcados
     donde los enseña la ortofoto.
-- **Las oficinas,** como las recuerda quien vivió allí: se sube por la escalera de la entrada principal a la planta
+- **Las oficinas,** como las recuerda quien vivió allí: se entra por la esquina y se sube por la escalera a la planta
   alta, la habitable, y de ahí se pasa a la de la nave 1, con los comedores comunes y el centro social. La planta baja
   está abandonada, con máquinas viejas de curtidos y de textil.
 - **La okupa:**
@@ -81,11 +82,15 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
   últimos mensajes del chat del denunciado, como mucho 90 días. Antes de jugar online por primera vez se aceptan unas
   normas.
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
+- **La gente del recinto:** gente anónima de cada grupo que hace su vida según la hora (de día, 60): charlan, se
+  sientan, trabajan, beben en la barra y bailan en las fiestas. Tres punkis van con su perro, y los perros ladran a
+  quien se acerca.
+- **La rave de la nave 4,** siempre en marcha, de día y de noche, con su DJ si no pincha ningún jugador. En cada fiesta,
+  quien está en la pista vota el tema siguiente, y suena el más votado.
+- **Los grafitis** que había entonces, sacados de un vídeo de la época; los que no se sabe en qué pared estaban van, de
+  momento, en paredes que encajan con el vídeo.
 - **Lo siguiente:**
-  - la gente anónima de cada grupo, que hace su vida por el recinto según la hora (ya hecha: va en la beta 10);
-  - los perros que siguen a los punkis y ladran a quien se acerca (ya hechos: van en la beta 10);
-  - votar en las fiestas el tema que pone el DJ;
-  - la puerta principal de la C/ Indústria y la pasarela del Besòs;
+  - el porche del chalet y más detalles de las calles, comparados con Street View de 2008;
   - más ropa de cada grupo, más parecida a la de entonces.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. La gente que pasea es anónima: no es nadie en
@@ -181,12 +186,16 @@ su permiso.
 - La prensa local de la época, entre otros somMollet,
   [6/2/2009](https://www.sommollet.cat/noticia/1954/uns-joves-okupen-la-teneria-i-hi-volen-habilitar-espais-per-a-tallers).
 - El catálogo de patrimonio del POUM de Mollet del Vallès (ficha AI.03.CA, «La Teneria», 2021).
+- La cartografía catastral de 2010 de la Dirección General del Catastro.
 - Los recuerdos de quien vivió allí.
 
 ## Créditos del material de terceros que sale en las capturas
 
 - Suelo y relieve de los alrededores y alturas de los edificios (LiDAR): © Institut Cartogràfic i Geològic de
   Catalunya (ICGC),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Huellas de los edificios del recinto en 2010: contiene información de la
+  [Dirección General del Catastro](https://www.catastro.hacienda.gob.es),
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Calles y edificios de alrededor: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright),
   [ODbL](https://opendatacommons.org/licenses/odbl/).
