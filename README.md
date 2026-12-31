@@ -13,9 +13,11 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 ## Cómo va (31/12/2026)
 
 - **El recinto:**
-  - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC;
+  - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC, y a su altura, con la
+    forma de sus cubiertas, medida con el LiDAR de julio de 2010;
   - sus interiores, el vallado y las dos entradas;
-  - alrededor, las calles, las vías con trenes de cercanías y los coches aparcados donde los enseña la ortofoto.
+  - alrededor, las calles con sus marcas, señales y árboles, las vías con trenes de cercanías y los coches aparcados
+    donde los enseña la ortofoto.
 - **Las oficinas,** como las recuerda quien vivió allí: se sube por la escalera de la entrada principal a la planta
   alta, la habitable, y de ahí se pasa a la de la nave 1, con los comedores comunes y el centro social. La planta baja
   está abandonada, con máquinas viejas de curtidos y de textil.
@@ -42,7 +44,7 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
   - en asamblea, también en el centro social, se decide en qué se gasta, y se ve: una fiesta grande, con más cajas y
     más focos; una barra nueva para el bar; una cocina nueva para el restaurante, o sofás y un proyector para el centro
     social. Se vota con las teclas 1 a 4;
-  - la hora del mundo, en pantalla, para saber qué está abierto, y un mapa del recinto (con la M) con lo que pasa ahora:
+  - la hora del mundo, en pantalla, para saber qué está abierto, un minimapa que gira contigo y un mapa del recinto (con la M) con lo que pasa ahora:
     las fiestas en marcha o por montar, los trabajos abiertos y cerrados, y la asamblea con la caja común;
   - al empezar, unas pistas cuentan cómo va: montar una fiesta, bailar, trabajar y decidir en asamblea.
 - **La noche:** el cielo es el de Mollet entonces, gris azulado, con el resplandor anaranjado de las farolas hacia
@@ -52,7 +54,7 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 - **Los pasos** suenan según lo que se pisa: cemento, asfalto, tierra, grava, hierba, madera, cerámica o metal.
 - **Online:** un servidor en internet, siempre encendido. En el menú, «Jugar online» dice cuántos hay conectados, sin
   escribir ninguna dirección. Cada jugador elige un mote y un grupo: raveros, punkis, los del skatepark o la gente del
-  poble. Se ven los motes de los más cercanos y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
+  poble. Se ven los motes de los más cercanos que están a la vista y las linternas de los demás, se habla por el chat (con la T) y, manteniendo el Tab, se ve
   quién está conectado. Una racha de mala conexión no te echa. Si se corta de verdad, el juego vuelve a entrar solo y
   apareces donde estabas; si en un minuto no lo consigue, se vuelve al menú y se explica por qué. Caben unas 100 personas a la vez: los cuerpos de
   los demás se simplifican con la distancia.
@@ -66,18 +68,24 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 - **Conducir** los camiones, las furgonetas, las autocaravanas y las campers de la okupa (las caravanas no): se
   cogen por la puerta del conductor, se llevan por el recinto y se quedan donde se dejan, también para los demás.
   Giran sobre las ruedas de atrás, como uno de verdad. Las naves con vehículos dentro tienen portones grandes,
-  provisionales, por los que salen. De noche, la linterna hace de faros.
+  provisionales, por los que salen. De noche, la linterna hace de faros. Al volante se va dentro de la cabina,
+  sentado.
 - **El aspecto de cada jugador,** en el lobby: primero se elige el grupo y después el personaje, a pantalla entera,
   que se gira y te mira. Cada grupo tiene sus looks ya hechos, y también se puede ir pieza a pieza: rastas, crestas,
   gorros, gafas, piercings, cadenas, chaquetas de cuero con tachuelas, sudaderas, cargo, tejanos rotos, botas y
   zapatillas de skate, en colores normales o flúor. Los ojos tienen el blanco, el iris y la pupila; el iris es marrón,
   de un tono que va con la piel.
 - **Chat de voz:** manteniendo la V («Hablar» en el móvil) te oyen los que están a menos de unos 30 m, y cada voz sale
-  de donde está quien habla. Se puede poner el micrófono abierto, bajar el volumen, silenciar a alguien o apagarla. El
-  servidor no guarda nada de lo que se dice.
+  de donde está quien habla. Se puede poner el micrófono abierto, bajar el volumen, silenciar a alguien (tampoco se ve
+  lo que escribe), denunciarlo o apagarla. El servidor no guarda nada de lo que se dice; de una denuncia guarda los
+  últimos mensajes del chat del denunciado, como mucho 90 días. Antes de jugar online por primera vez se aceptan unas
+  normas.
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **Lo siguiente:**
-  - gente anónima de cada grupo que hace su vida por el recinto según la hora;
+  - la gente anónima de cada grupo, que hace su vida por el recinto según la hora (ya hecha: va en la beta 10);
+  - los perros que siguen a los punkis y ladran a quien se acerca;
+  - votar en las fiestas el tema que pone el DJ;
+  - la puerta principal de la C/ Indústria y la pasarela del Besòs;
   - más ropa de cada grupo, más parecida a la de entonces.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. La gente que pasea es anónima: no es nadie en
@@ -97,6 +105,8 @@ su permiso.
 | ![La entrada a las once de la noche](capturas/2026-12-29/58_noche_entrada_23h.jpg)<br>La entrada principal a las once de la noche, con las farolas | ![El cielo de noche](capturas/2026-12-29/63_cielo_noche.jpg)<br>El cielo de noche: gris azulado, con el resplandor de las farolas hacia Barcelona |
 | ![Al atardecer](capturas/2026-12-29/64_atardecer_entrada.jpg)<br>La entrada al atardecer, a las nueve menos cuarto | ![El bar de noche](capturas/2026-12-29/65_bar_noche.jpg)<br>El bar de noche, con las bombillas |
 | ![El skatepark de noche](capturas/2026-12-29/66_skatepark_noche.jpg)<br>El skatepark de la nave 2 de noche, con los fluorescentes: donde no llegan, casi a oscuras | ![El skatepark de hormigón](capturas/2026-12-29/75_skatepark_hormigon.jpg)<br>El skatepark, de hormigón, como era |
+| ![Los edificios a su altura](capturas/2026-12-31/108_alturas_lidar.jpg)<br>Los edificios a su altura, medida con el LiDAR del ICGC de julio de 2010 | ![Las cubiertas desde la C/ Bilbao](capturas/2026-12-31/109_cubiertas_lidar_calle_bilbao.jpg)<br>La fachada de la C/ Bilbao y, detrás, las cubiertas con su forma |
+| ![La C/ Bilbao](capturas/2026-12-31/110_calle_bilbao_arboles.jpg)<br>La C/ Bilbao, con sus árboles | ![El aparcamiento](capturas/2026-12-31/111_aparcamiento.jpg)<br>El aparcamiento, con su señal y su panel |
 
 ### Por dentro
 
@@ -161,11 +171,13 @@ su permiso.
 | ![Los motes con mucha gente](capturas/2026-12-31/96_motes_con_gente.jpg)<br>Con cien en la pista, solo se ven los motes de los más cercanos (cuerpos de prueba) | ![Las ciberrastas de noche](capturas/2026-12-31/97_ciberrastas_noche.jpg)<br>Las ciberrastas, de noche: los anillos brillan en el color del pelo |
 | ![Los raveros de noche](capturas/2026-12-31/98_raveros_noche.jpg)<br>Los looks de los raveros, de noche: lo flúor brilla en el color que se elige (provisionales) | ![Los ojos, de frente](capturas/2026-12-31/99_ojos_de_frente.jpg)<br>Los ojos: el blanco, el iris y la pupila (aspectos de prueba) |
 | ![Los ojos, de tres cuartos](capturas/2026-12-31/100_ojos_de_tres_cuartos.jpg)<br>De tres cuartos | ![Los ojos, con la piel clara](capturas/2026-12-31/101_ojos_piel_clara.jpg)<br>El iris va con la piel: más claro con la piel clara |
-| ![Los ojos, de noche](capturas/2026-12-31/102_ojos_de_noche.jpg)<br>De noche | |
+| ![Los ojos, de noche](capturas/2026-12-31/102_ojos_de_noche.jpg)<br>De noche | ![El minimapa](capturas/2026-12-31/106_minimapa_ordenador.jpg)<br>El minimapa, siempre a la vista: gira contigo |
+| ![El minimapa en el móvil](capturas/2026-12-31/107_minimapa_movil.jpg)<br>En el móvil va encima de la hora; al tocarlo se abre el mapa grande | |
 
 ## Fuentes
 
-- Ortofotos y modelo de elevaciones del Institut Cartogràfic i Geològic de Catalunya (ICGC), de 2008 a 2012.
+- Ortofotos (de 2008 a 2012), modelo de elevaciones y LiDAR (vuelos de 2008 y 2010) del Institut Cartogràfic i
+  Geològic de Catalunya (ICGC).
 - La prensa local de la época, entre otros somMollet,
   [6/2/2009](https://www.sommollet.cat/noticia/1954/uns-joves-okupen-la-teneria-i-hi-volen-habilitar-espais-per-a-tallers).
 - El catálogo de patrimonio del POUM de Mollet del Vallès (ficha AI.03.CA, «La Teneria», 2021).
@@ -173,7 +185,8 @@ su permiso.
 
 ## Créditos del material de terceros que sale en las capturas
 
-- Suelo y relieve de los alrededores: © Institut Cartogràfic i Geològic de Catalunya (ICGC),
+- Suelo y relieve de los alrededores y alturas de los edificios (LiDAR): © Institut Cartogràfic i Geològic de
+  Catalunya (ICGC),
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Calles y edificios de alrededor: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright),
   [ODbL](https://opendatacommons.org/licenses/odbl/).

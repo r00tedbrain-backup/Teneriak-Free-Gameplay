@@ -2,7 +2,33 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
-## 31/12/2026
+## 31/12/2026, por la tarde
+
+- **Beta 9:** el chat de voz arreglado, un minimapa siempre a la vista y la forma de denunciar a quien no cumple las
+  normas. Sale para el ordenador, Android e iPhone.
+- **La voz:** ya no llega a trozos. El juego no leía a tiempo todo lo que entraba por el micrófono: en el Mac casi no
+  salía nada y en el iPhone se cortaba.
+- **Minimapa:** un disco en una esquina que gira con la cámara, con los edificios, las entradas, las fiestas en marcha,
+  los demás jugadores cerca y los nombres de los sitios. En el móvil, al tocarlo se abre el mapa grande.
+- **Normas y denuncias:** antes de jugar online por primera vez hay que aceptar unas normas, y desde la pausa se puede
+  denunciar a otro jugador. El servidor guarda la denuncia con los últimos mensajes del chat del denunciado, como mucho
+  90 días; la voz no se guarda nunca. Silenciar a alguien ahora también esconde sus mensajes.
+- **Los edificios, a su altura:** medida con el LiDAR del ICGC de julio de 2010, con la forma de sus cubiertas.
+- **Las calles:** las marcas de la autopista, la señal y el panel del aparcamiento y los árboles de la C/ Bilbao.
+- **Al volante** se va dentro de la cabina, sentado, con los cristales y el volante.
+- **Los motes** solo salen sobre quien se ve: ya no se ven a través de las paredes.
+- **Lo próximo (beta 10):** la gente anónima de cada grupo, que hace su vida por el recinto según la hora; los perros
+  que siguen a los punkis y ladran a quien se acerca; votar en las fiestas el tema que pone el DJ, y la puerta
+  principal de la C/ Indústria con la pasarela del Besòs.
+
+![El minimapa, en el ordenador](capturas/2026-12-31/106_minimapa_ordenador.jpg)
+![El minimapa, en el móvil](capturas/2026-12-31/107_minimapa_movil.jpg)
+![Los edificios a su altura, desde el suroeste](capturas/2026-12-31/108_alturas_lidar.jpg)
+![Las cubiertas, desde la C/ Bilbao](capturas/2026-12-31/109_cubiertas_lidar_calle_bilbao.jpg)
+![La C/ Bilbao, con sus árboles](capturas/2026-12-31/110_calle_bilbao_arboles.jpg)
+![El aparcamiento](capturas/2026-12-31/111_aparcamiento.jpg)
+
+## 31/12/2026, por la mañana
 
 - **Beta 8:** los personajes tienen ojos de verdad, y la conexión aguanta mucho mejor.
 - **Ojos:** el blanco, el iris y la pupila, con la línea de las pestañas; antes parecía que iban con los ojos cerrados.
