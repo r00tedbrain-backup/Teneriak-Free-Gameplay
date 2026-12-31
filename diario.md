@@ -18,6 +18,9 @@ Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 ![Los ojos, de tres cuartos](capturas/2026-12-31/100_ojos_de_tres_cuartos.jpg)
 ![Los ojos, con la piel clara](capturas/2026-12-31/101_ojos_piel_clara.jpg)
 ![Los ojos, de noche](capturas/2026-12-31/102_ojos_de_noche.jpg)
+![El lobby, con los ojos: tu grupo](capturas/2026-12-31/103_lobby_tu_grupo.jpg)
+![El lobby, con los ojos: tu aspecto](capturas/2026-12-31/104_lobby_tu_aspecto.jpg)
+![Los looks de cada grupo, con los ojos (provisionales)](capturas/2026-12-31/105_looks_por_grupo.jpg)
 
 - **Beta 7:** en las fiestas se baila a tiempo con la música, la nave 4 tiene más luz y los motes se leen aunque haya
   mucha gente.

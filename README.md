@@ -147,8 +147,8 @@ su permiso.
 
 | | |
 |---|---|
-| ![El lobby: tu grupo](capturas/2026-12-30/89_lobby_tu_grupo.jpg)<br>El lobby: primero se elige el grupo | ![El lobby: tu aspecto](capturas/2026-12-30/90_lobby_tu_aspecto.jpg)<br>Después, tu aspecto: un look de tu grupo o pieza a pieza, con el personaje delante |
-| ![Los looks de cada grupo](capturas/2026-12-30/91_looks_por_grupo.jpg)<br>Los looks de cada grupo, provisionales hasta ver fotos de entonces | ![La pausa](capturas/2026-12-29/23_pausa.jpg)<br>La pausa |
+| ![El lobby: tu grupo](capturas/2026-12-31/103_lobby_tu_grupo.jpg)<br>El lobby: primero se elige el grupo | ![El lobby: tu aspecto](capturas/2026-12-31/104_lobby_tu_aspecto.jpg)<br>Después, tu aspecto: un look de tu grupo o pieza a pieza, con el personaje delante |
+| ![Los looks de cada grupo](capturas/2026-12-31/105_looks_por_grupo.jpg)<br>Los looks de cada grupo, provisionales hasta ver fotos de entonces | ![La pausa](capturas/2026-12-29/23_pausa.jpg)<br>La pausa |
 | ![El chat de voz](capturas/2026-12-30/92_chat_de_voz.jpg)<br>Los ajustes del chat de voz, en la pausa: mantener la V o micrófono abierto, el volumen y silenciar a alguien | ![Hablar en el móvil](capturas/2026-12-30/93_movil_hablar.jpg)<br>En el móvil, «Hablar» mientras se mantiene, y arriba quién habla (robots de prueba) |
 | ![Linternas de otros jugadores](capturas/2026-12-29/24_linternas_online.jpg)<br>Online, de noche, con las linternas de otros jugadores (maniquíes de prueba) | ![La energía](capturas/2026-12-29/29_energia.jpg)<br>La barra de energía, abajo a la izquierda: sube bailando |
 | ![Jugar online](capturas/2026-12-29/67_jugar_online.jpg)<br>«Jugar online», con cuántos hay conectados | ![Quién está conectado](capturas/2026-12-29/68_quien_esta_conectado.jpg)<br>Manteniendo el Tab, quién está conectado y de qué grupo es |
