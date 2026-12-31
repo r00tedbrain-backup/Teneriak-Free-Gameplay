@@ -7,7 +7,8 @@ fiestas.
 Se juega online, en un mundo compartido que no se apaga, y pasan el día y la noche. Está hecho con Godot 4.7 y
 Blender, con aspecto realista.
 
-Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarrollo va en un repositorio privado.
+Aquí se enseña cómo avanza, con capturas y un [diario](diario.md). El desarrollo va en un repositorio privado. La
+política de privacidad del juego está en [privacidad.md](privacidad.md).
 
 ## Cómo va (31/12/2026)
 
