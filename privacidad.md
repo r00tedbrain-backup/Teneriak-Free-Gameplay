@@ -1,9 +1,10 @@
 # Política de privacidad de La Teneriak
 
-Actualizada el 31 de diciembre de 2026.
+Actualizada el 1 de enero de 2027.
 
 La Teneriak es un juego gratuito, sin anuncios ni compras, desarrollado por r00tedbrain (en Google Play lo publica la
-cuenta de desarrollador SafeDevsBWT). No te pide tu nombre real, tu correo ni tu teléfono, no tiene cuentas y no lleva
+cuenta de desarrollador SafeDevsBWT). No te pide tu nombre real, tu correo ni tu teléfono, no tiene cuentas con nombre
+ni contraseña y no lleva
 programas de terceros de publicidad ni de estadísticas.
 
 ## Si juegas solo
@@ -21,24 +22,53 @@ El juego se conecta a nuestro servidor y le envía:
 - tu voz, solo si usas el chat de voz y mientras hablas, que el servidor reparte en el momento a quien está cerca de ti
   en el juego;
 - las denuncias que hagas de otros jugadores (ver «Denuncias»);
-- un código al azar que el juego crea cada vez que se abre, para que puedas volver a entrar si se corta la conexión.
+- un código al azar que el juego crea la primera vez que juegas online y guarda en tu dispositivo, para que el
+  servidor te reconozca y guarde tu progreso (ver «Qué guardamos»);
+- otro código al azar que el juego crea cada vez que se abre, para que puedas volver a entrar si se corta la conexión.
 
 Antes de entrar, en el menú, el juego le pregunta al servidor cuánta gente hay conectada. Esa consulta no envía nada
 tuyo.
 
 ## Qué guardamos
 
+- Tu progreso en el juego (el dinero y la chatarra que llevas y los tatuajes que tengas) se guarda en el servidor junto
+  a una huella del código de tu dispositivo (un resumen del que no se puede sacar el código) y la fecha del último día
+  que jugaste online. No se guarda con tu mote ni con tu dirección IP. Se borra solo si pasas 180 días sin jugar
+  online, y puedes borrarlo tú cuando quieras (ver «Borrar tus datos»). Las copias de seguridad del servidor se borran
+  solas como mucho a los 14 días.
 - La voz no se guarda nunca: el servidor la reparte y la olvida.
 - Los mensajes del chat no se guardan en disco, salvo los de un jugador al que alguien denuncia (ver «Denuncias»). Para
   poder adjuntarlos a una denuncia, el servidor tiene en memoria los últimos mensajes de cada jugador conectado (como
   mucho 20, de los últimos 10 minutos) y los olvida cuando se va.
 - Mientras estás conectado, el servidor tiene en memoria tu mote, tu aspecto y cómo estás en el juego (dónde, tu
   energía…). Cuando te vas, recuerda durante 5 minutos dónde estabas y cómo, por si vuelves; después lo borra.
-- Aparte de las denuncias, nada tuyo se guarda en disco ni en los registros del servidor. El servidor sí guarda el mundo
-  del juego (la hora y lo que hay montado o abierto, como las fiestas o el dinero de la caja común), que no tiene datos
-  tuyos.
+- Aparte de tu progreso y de las denuncias, nada tuyo se guarda en disco ni en los registros del servidor. El servidor
+  sí guarda el mundo del juego (la hora y lo que hay montado o abierto, como las fiestas o el dinero de la caja común),
+  que no tiene datos tuyos.
 - Tu dirección IP se usa para la conexión y, solo en memoria, para limitar las consultas que se le hacen al servidor.
   No se guarda en disco ni en los registros.
+
+## Borrar tus datos
+
+Para borrar tus datos de La Teneriak del servidor:
+
+1. Abre el juego y entra en «Jugar online».
+2. Abre el menú de pausa: con Esc en el ordenador, o con el botón «Pausa» en el móvil.
+3. Pulsa «Borrar mis datos del servidor» («Borrar mis datos» en el móvil) y confírmalo.
+
+Se borran en el momento, del servidor y de sus copias de seguridad, tu progreso (el dinero, la chatarra y los tatuajes)
+y la huella del código de tu dispositivo, y el juego borra ese código de tu dispositivo. La próxima vez que juegues
+online empezarás de cero.
+
+Lo que no se borra así, porque no va unido a ese código:
+
+- las denuncias en las que salga tu mote (ver «Denuncias»), que se borran solas a los 90 días. Si quieres que borremos
+  antes una, escríbenos (ver «Contacto»);
+- el mundo del juego, que no tiene datos tuyos.
+
+Si ya no tienes el juego o has borrado sus datos, se ha perdido el código de tu dispositivo y no hay forma de saber cuál
+era tu progreso: el servidor lo borra solo a los 180 días sin jugar online. En el móvil, tus ajustes se borran al
+desinstalar el juego.
 
 ## Denuncias
 
@@ -49,8 +79,9 @@ quien lleva el servidor, para revisarlas, y se borran solas a los 90 días.
 
 ## En tu dispositivo
 
-El juego guarda en tu dispositivo tus ajustes: el mote, el grupo, el aspecto, el volumen, los gráficos, a quién has
-silenciado y si has aceptado las normas para jugar online. No salen de él, salvo lo que se envía al jugar online.
+El juego guarda en tu dispositivo tus ajustes y el código para jugar online: el mote, el grupo, el aspecto, el
+volumen, los gráficos, a quién has silenciado, si has aceptado las normas para jugar online y ese código. No salen de
+él, salvo lo que se envía al jugar online.
 
 ## El micrófono
 
