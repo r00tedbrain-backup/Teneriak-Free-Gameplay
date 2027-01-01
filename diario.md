@@ -2,6 +2,30 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 1/1/2027, la beta 11
+
+- **Beta 11: la economía.** Cada jugador lleva ahora su propio dinero y lo gana trabajando. Sale para el ordenador,
+  Android e iPhone.
+- **Tu dinero,** abajo a la izquierda, junto a la energía. Cada trabajo paga a quien lo hace y el resto va a la caja
+  común, y el aviso de cada sitio dice lo que cuesta y lo que paga. Tomar algo en la barra cuesta 1 €.
+- **La chatarra:** cinco montones por el recinto. Se prepara con un minijuego, echando cada pieza al saco de su metal,
+  y cada noche viene una furgoneta de chatarreros a comprarla.
+- **Lo que se estropea:** los generadores, la nevera del bar y algunas farolas se averían y se apagan hasta que alguien
+  los arregla, y cobra. Los vehículos, a veces, al bajarse después de conducir.
+- **Pinchar** paga mientras otros jugadores bailan en tu pista.
+- **Los tatuajes:** catorce diseños propios, que de momento lleva la gente del recinto.
+- **Tu progreso se guarda en el servidor,** sin cuentas ni contraseñas: el juego crea un código en tu dispositivo la
+  primera vez que juegas online. Desde la pausa se puede borrar todo en el momento.
+- **El recinto:** el porche del chalet con sus dos escaleras, la casa de la nave 18 con su remate curvo y su porche,
+  los adoquines de la C/ Indústria hasta la C/ Bilbao, la malla de rombos de la entrada principal y la autopista con
+  sus líneas en su sitio.
+
+![El dinero en pantalla](capturas/2027-01-01/120_dinero_en_pantalla.jpg)
+![El minijuego de la chatarra](capturas/2027-01-01/121_minijuego_chatarra.jpg)
+![Tatuajes en la gente del recinto](capturas/2027-01-01/122_tatuajes.jpg)
+![El porche del chalet](capturas/2027-01-01/123_porche_chalet.jpg)
+![La casa de la nave 18](capturas/2027-01-01/124_casa_italianos.jpg)
+
 ## 1/1/2027, de madrugada
 
 - **Beta 10:** el recinto corregido con el Catastro de 2010, sus entradas como eran, la rave de la nave 4 siempre en

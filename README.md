@@ -16,7 +16,7 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
   - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC y corregidos con el
     Catastro de 2010, y a su altura, con la forma de sus cubiertas, medida con el LiDAR de julio de 2010;
   - sus interiores y el vallado, con el portón verde de la entrada principal en la C/ Indústria, la cancela de la
-    esquina de las oficinas, que se abre y se cierra, y la pasarela del Besòs;
+    esquina de las oficinas, que se abre y se cierra, la pasarela del Besòs y el porche del chalet;
   - alrededor, las calles con sus marcas, señales y árboles, las vías con trenes de cercanías y los coches aparcados
     donde los enseña la ortofoto.
 - **Las oficinas,** como las recuerda quien vivió allí: se entra por la esquina y se sube por la escalera a la planta
@@ -39,15 +39,23 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
     bailando y puede cambiar de tema para todos.
 - **La comunidad:**
   - con la energía se trabaja, cada sitio con su horario: la barra de las fiestas, el bar, el restaurante, el taller de
-    ropa, la serigrafía y los talleres mecánicos. Lo que se gana va a una caja común, en el centro social;
+    ropa, la serigrafía y los talleres mecánicos. Cada trabajo paga a quien lo hace, y el resto va a una caja común, en
+    el centro social;
   - cada trabajo es un minijuego corto: memorizar un pedido y servirlo, cocinar a tiempo, coser siguiendo la línea de
-    tiza, estampar camisetas al ritmo justo o arreglar un motor. Lo que se cobra no depende de cómo salga;
+    tiza, estampar camisetas al ritmo justo, arreglar un motor o echar cada pieza de chatarra al saco de su metal. Lo
+    que se cobra no depende de cómo salga;
   - en asamblea, también en el centro social, se decide en qué se gasta, y se ve: una fiesta grande, con más cajas y
     más focos; una barra nueva para el bar; una cocina nueva para el restaurante, o sofás y un proyector para el centro
     social. Se vota con las teclas 1 a 4;
   - la hora del mundo, en pantalla, para saber qué está abierto, un minimapa que gira contigo y un mapa del recinto (con la M) con lo que pasa ahora:
     las fiestas en marcha o por montar, los trabajos abiertos y cerrados, y la asamblea con la caja común;
   - al empezar, unas pistas cuentan cómo va: montar una fiesta, bailar, trabajar y decidir en asamblea.
+- **Tu dinero** (desde la beta 11): cada uno lleva el suyo, junto a la energía, y lo gana trabajando, preparando
+  chatarra (cinco montones por el recinto, que una furgoneta viene a comprar cada noche), arreglando lo que se estropea
+  (generadores, farolas, la nevera del bar y los motores de los vehículos) o pinchando mientras otros bailan. Tomar algo
+  en la barra cuesta 1 €. Se guarda en el servidor, sin cuentas: con un código que el juego crea en tu dispositivo. Se
+  puede borrar desde la pausa.
+- **Los tatuajes:** catorce diseños propios, que de momento lleva la gente del recinto.
 - **La noche:** el cielo es el de Mollet entonces, gris azulado, con el resplandor anaranjado de las farolas hacia
   Barcelona y pocas estrellas. Se encienden las farolas y las luces de las casas y los talleres, que ya no atraviesan
   los muros, y cada uno lleva su linterna (con la F). Dentro de las naves hay menos luz que fuera: las que no tienen
@@ -90,7 +98,8 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 - **Los grafitis** que había entonces, sacados de un vídeo de la época; los que no se sabe en qué pared estaban van, de
   momento, en paredes que encajan con el vídeo.
 - **Lo siguiente:**
-  - el porche del chalet y más detalles de las calles, comparados con Street View de 2008;
+  - hacerse un tatuaje, pagando, y tatuar a otros;
+  - más detalles de las calles, comparados con Street View de 2008;
   - más ropa de cada grupo, más parecida a la de entonces.
 
 **Personajes:** cada uno sale de una ficha que valida quien vivió allí. La gente que pasea es anónima: no es nadie en
@@ -112,6 +121,9 @@ su permiso.
 | ![El skatepark de noche](capturas/2026-12-29/66_skatepark_noche.jpg)<br>El skatepark de la nave 2 de noche, con los fluorescentes: donde no llegan, casi a oscuras | ![El skatepark de hormigón](capturas/2026-12-29/75_skatepark_hormigon.jpg)<br>El skatepark, de hormigón, como era |
 | ![Los edificios a su altura](capturas/2026-12-31/108_alturas_lidar.jpg)<br>Los edificios a su altura, medida con el LiDAR del ICGC de julio de 2010 | ![Las cubiertas desde la C/ Bilbao](capturas/2026-12-31/109_cubiertas_lidar_calle_bilbao.jpg)<br>La fachada de la C/ Bilbao y, detrás, las cubiertas con su forma |
 | ![La C/ Bilbao](capturas/2026-12-31/110_calle_bilbao_arboles.jpg)<br>La C/ Bilbao, con sus árboles | ![El aparcamiento](capturas/2026-12-31/111_aparcamiento.jpg)<br>El aparcamiento, con su señal y su panel |
+| ![La entrada principal](capturas/2027-01-01/117_entrada_principal.jpg)<br>La entrada principal, en la C/ Indústria | ![La cancela de las oficinas](capturas/2027-01-01/118_cancela_oficinas.jpg)<br>La cancela de la esquina de las oficinas, abierta |
+| ![La pasarela del Besòs](capturas/2027-01-01/119_pasarela_besos.jpg)<br>La pasarela del Besòs | ![El porche del chalet](capturas/2027-01-01/123_porche_chalet.jpg)<br>El porche del chalet, con sus dos escaleras |
+| ![La casa de la nave 18](capturas/2027-01-01/124_casa_italianos.jpg)<br>La casa de la nave 18, con su remate curvo y su porche |  |
 
 ### Por dentro
 
@@ -145,6 +157,7 @@ su permiso.
 | ![Una fiesta grande](capturas/2026-12-29/44_fiesta_grande_laseres.jpg)<br>Una fiesta grande, decidida en asamblea: un muro de cajas más largo | ![La fiesta grande de la nave 4](capturas/2026-12-29/45_fiesta_grande_nave_4.jpg)<br>Más focos sobre la pista |
 | ![La cabina del DJ](capturas/2026-12-29/57_cabina_dj_nave_5.jpg)<br>La cabina del DJ en la nave 5: quien se pone a los platos pincha y cambia de tema | ![Los haces de noche](capturas/2026-12-29/59_haces_nave_4_noche.jpg)<br>Los haces de las cabezas móviles, de noche; de día, sin humo, casi no se ven |
 | ![La pista de la nave 4 de noche](capturas/2026-12-31/94_nave_4_pista_noche.jpg)<br>La pista de la nave 4 a medianoche, con un baño de luz violeta y naranja | ![Desde la cabina](capturas/2026-12-31/95_nave_4_cabina_noche.jpg)<br>La nave 4 desde la cabina del DJ |
+| ![La rave de la nave 4, de noche](capturas/2027-01-01/115_rave_noche.jpg)<br>La rave de la nave 4, siempre en marcha: de noche | ![La rave de la nave 4, de día](capturas/2027-01-01/116_rave_dia.jpg)<br>Y de día |
 
 ### La comunidad
 
@@ -158,6 +171,7 @@ su permiso.
 | ![La hora en pantalla](capturas/2026-12-29/51_hora_en_pantalla.jpg)<br>La hora del mundo, encima de la energía | ![La caja no llega](capturas/2026-12-29/62_asamblea_caja_corta.jpg)<br>Si la caja común no llega, «Convocar» sale apagado y dice cuánto falta |
 | ![Cocinar](capturas/2026-12-29/70_minijuego_cocinar.jpg)<br>Minijuego del restaurante: parar la aguja en la zona clara, cuatro veces | ![Coser](capturas/2026-12-29/71_minijuego_coser.jpg)<br>En el taller de ropa: seguir la línea de tiza con la aguja |
 | ![Estampar camisetas](capturas/2026-12-29/72_minijuego_estampar.jpg)<br>En la serigrafía: pasar la rasqueta ni muy deprisa ni muy despacio | |
+| ![El dinero en pantalla](capturas/2027-01-01/120_dinero_en_pantalla.jpg)<br>Tu dinero y tu chatarra, junto a la energía, y lo que paga cada trabajo | ![Preparar chatarra](capturas/2027-01-01/121_minijuego_chatarra.jpg)<br>Preparar chatarra: cada pieza al saco de su metal |
 
 ### El juego
 
@@ -178,6 +192,7 @@ su permiso.
 | ![Los ojos, de tres cuartos](capturas/2026-12-31/100_ojos_de_tres_cuartos.jpg)<br>De tres cuartos | ![Los ojos, con la piel clara](capturas/2026-12-31/101_ojos_piel_clara.jpg)<br>El iris va con la piel: más claro con la piel clara |
 | ![Los ojos, de noche](capturas/2026-12-31/102_ojos_de_noche.jpg)<br>De noche | ![El minimapa](capturas/2026-12-31/106_minimapa_ordenador.jpg)<br>El minimapa, siempre a la vista: gira contigo |
 | ![El minimapa en el móvil](capturas/2026-12-31/107_minimapa_movil.jpg)<br>En el móvil va encima de la hora; al tocarlo se abre el mapa grande | |
+| ![Tatuajes](capturas/2027-01-01/122_tatuajes.jpg)<br>Tatuajes en la gente del recinto: catorce diseños propios |  |
 
 ## Fuentes
 
