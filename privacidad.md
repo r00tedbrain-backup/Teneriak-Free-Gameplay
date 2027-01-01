@@ -45,8 +45,23 @@ tuyo.
 - Aparte de tu progreso y de las denuncias, nada tuyo se guarda en disco ni en los registros del servidor. El servidor
   sí guarda el mundo del juego (la hora y lo que hay montado o abierto, como las fiestas o el dinero de la caja común),
   que no tiene datos tuyos.
-- Tu dirección IP se usa para la conexión y, solo en memoria, para limitar las consultas que se le hacen al servidor.
-  No se guarda en disco ni en los registros.
+- Tu dirección IP se usa para la conexión y, solo en memoria, para limitar las consultas que se le hacen al servidor y
+  los códigos equivocados para pasar a otro dispositivo (ver «Pasar a otro dispositivo»). No se guarda en disco ni en
+  los registros.
+
+## Pasar a otro dispositivo
+
+Si cambias de dispositivo, puedes llevarte tu progreso:
+
+1. En el dispositivo viejo, jugando online, abre el menú de pausa y pulsa «Pasar a otro dispositivo». El juego te da un
+   código de 8 letras y números.
+2. En el nuevo, pulsa «Vengo de otro dispositivo», debajo de «Jugar online», y escribe el código.
+
+El código vale 10 minutos y una sola vez, y el servidor solo lo guarda en memoria, nunca en disco. Al usarlo, tu
+progreso pasa al código del dispositivo nuevo, y el del viejo se olvida: si vuelves a jugar online en el viejo,
+empezarás de cero. Si en el nuevo ya tenías progreso, se sustituye por el del viejo. Para que nadie pueda adivinar un
+código, el servidor recuerda durante 10 minutos, también solo en memoria, cuántos códigos equivocados llegan desde cada
+dirección IP.
 
 ## Borrar tus datos
 
@@ -67,7 +82,8 @@ Lo que no se borra así, porque no va unido a ese código:
 - el mundo del juego, que no tiene datos tuyos.
 
 Si ya no tienes el juego o has borrado sus datos, se ha perdido el código de tu dispositivo y no hay forma de saber cuál
-era tu progreso: el servidor lo borra solo a los 180 días sin jugar online. En el móvil, tus ajustes se borran al
+era tu progreso: el servidor lo borra solo a los 180 días sin jugar online. Si vas a cambiar de dispositivo, pásalo
+antes (ver «Pasar a otro dispositivo»). En el móvil, tus ajustes se borran al
 desinstalar el juego.
 
 ## Denuncias

@@ -54,8 +54,10 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
   chatarra (cinco montones por el recinto, que una furgoneta viene a comprar cada noche), arreglando lo que se estropea
   (generadores, farolas, la nevera del bar y los motores de los vehículos) o pinchando mientras otros bailan. Tomar algo
   en la barra cuesta 1 €. Se guarda en el servidor, sin cuentas: con un código que el juego crea en tu dispositivo. Se
-  puede borrar desde la pausa.
-- **Los tatuajes:** catorce diseños propios, que de momento lleva la gente del recinto.
+  puede borrar desde la pausa y, si cambias de dispositivo, llevártelo con un código de un solo uso.
+- **Los tatuajes** (desde la beta 12): catorce diseños propios. Te los haces en el estudio, pagando según el tamaño:
+  te tatúa otro jugador, con un minijuego en el que repasa tu diseño con la aguja, o, por la tarde, el tatuador del
+  estudio. Todos ven tu tatuaje en el momento, y se guarda con tu progreso.
 - **La noche:** el cielo es el de Mollet entonces, gris azulado, con el resplandor anaranjado de las farolas hacia
   Barcelona y pocas estrellas. Se encienden las farolas y las luces de las casas y los talleres, que ya no atraviesan
   los muros, y cada uno lleva su linterna (con la F). Dentro de las naves hay menos luz que fuera: las que no tienen
@@ -98,7 +100,6 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 - **Los grafitis** que había entonces, sacados de un vídeo de la época; los que no se sabe en qué pared estaban van, de
   momento, en paredes que encajan con el vídeo.
 - **Lo siguiente:**
-  - hacerse un tatuaje, pagando, y tatuar a otros;
   - más detalles de las calles, comparados con Street View de 2008;
   - más ropa de cada grupo, más parecida a la de entonces.
 
@@ -123,7 +124,7 @@ su permiso.
 | ![La C/ Bilbao](capturas/2026-12-31/110_calle_bilbao_arboles.jpg)<br>La C/ Bilbao, con sus árboles | ![El aparcamiento](capturas/2026-12-31/111_aparcamiento.jpg)<br>El aparcamiento, con su señal y su panel |
 | ![La entrada principal](capturas/2027-01-01/117_entrada_principal.jpg)<br>La entrada principal, en la C/ Indústria | ![La cancela de las oficinas](capturas/2027-01-01/118_cancela_oficinas.jpg)<br>La cancela de la esquina de las oficinas, abierta |
 | ![La pasarela del Besòs](capturas/2027-01-01/119_pasarela_besos.jpg)<br>La pasarela del Besòs | ![El porche del chalet](capturas/2027-01-01/123_porche_chalet.jpg)<br>El porche del chalet, con sus dos escaleras |
-| ![La casa de la nave 18](capturas/2027-01-01/124_casa_italianos.jpg)<br>La casa de la nave 18, con su remate curvo y su porche |  |
+| ![La casa de la nave 18](capturas/2027-01-01/124_casa_italianos.jpg)<br>La casa de la nave 18, con su remate curvo y su porche | ![Los grafitis del porche](capturas/2027-01-01/127_grafitis_porche.jpg)<br>Los grafitis del porche del chalet |
 
 ### Por dentro
 
@@ -172,6 +173,7 @@ su permiso.
 | ![Cocinar](capturas/2026-12-29/70_minijuego_cocinar.jpg)<br>Minijuego del restaurante: parar la aguja en la zona clara, cuatro veces | ![Coser](capturas/2026-12-29/71_minijuego_coser.jpg)<br>En el taller de ropa: seguir la línea de tiza con la aguja |
 | ![Estampar camisetas](capturas/2026-12-29/72_minijuego_estampar.jpg)<br>En la serigrafía: pasar la rasqueta ni muy deprisa ni muy despacio | |
 | ![El dinero en pantalla](capturas/2027-01-01/120_dinero_en_pantalla.jpg)<br>Tu dinero y tu chatarra, junto a la energía, y lo que paga cada trabajo | ![Preparar chatarra](capturas/2027-01-01/121_minijuego_chatarra.jpg)<br>Preparar chatarra: cada pieza al saco de su metal |
+| ![El menú de los tatuajes](capturas/2027-01-01/125_menu_tatuajes.jpg)<br>Hacerse un tatuaje: el diseño, el sitio y si te lo tapa la ropa | ![Tatuando una rosa](capturas/2027-01-01/126_minijuego_tatuador.jpg)<br>Quien tatúa repasa el diseño con la aguja |
 
 ### El juego
 

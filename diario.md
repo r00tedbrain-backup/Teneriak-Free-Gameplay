@@ -2,6 +2,21 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 1/1/2027, la beta 12
+
+- **Beta 12: los tatuajes.** Ya te los puedes hacer. Sale para el ordenador, Android e iPhone.
+- **Hacerte un tatuaje:** en el estudio, junto a la camilla, eliges uno de los catorce diseños y dónde lo quieres, y
+  pagas según el tamaño. El menú dice qué sitios tienes ya ocupados y cuáles te tapa la ropa.
+- **Tatuar:** te tatúa otro jugador que esté junto al taburete, con un minijuego en el que repasa tu diseño con la
+  aguja, y se lleva la mayor parte de lo que pagas; el resto va a la caja común. Si no hay nadie, por la tarde te lo
+  hace el tatuador del estudio. Todos ven tu tatuaje en el momento, y se guarda con tu progreso.
+- **Pasar a otro dispositivo:** desde la pausa, un código de un solo uso para llevarte tu progreso a otro dispositivo.
+- **El porche del chalet,** con dos grafitis más.
+
+![El menú de los tatuajes](capturas/2027-01-01/125_menu_tatuajes.jpg)
+![Tatuando una rosa](capturas/2027-01-01/126_minijuego_tatuador.jpg)
+![Los grafitis del porche del chalet](capturas/2027-01-01/127_grafitis_porche.jpg)
+
 ## 1/1/2027, la beta 11
 
 - **Beta 11: la economía.** Cada jugador lleva ahora su propio dinero y lo gana trabajando. Sale para el ordenador,
