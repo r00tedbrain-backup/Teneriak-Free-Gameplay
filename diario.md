@@ -2,6 +2,25 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 1/1/2027, la beta 13
+
+- **Beta 13: el recinto, más fiel a 2010.** Sale para el ordenador, Android e iPhone.
+- **Los tejados, con el LiDAR de julio de 2010:** la nave 5, en diente de sierra, y las naves 7 y 8, con el escalón
+  de sus lucernarios. Los de otras tres naves ya llegan justo a sus muros.
+- **La chimenea,** tres metros más allá, donde la ponen el LiDAR y las ortofotos de 2010 y 2011.
+- **Alrededor:** los bloques de pisos de enfrente y la estación, en su sitio y a su altura, con el Catastro y el LiDAR
+  de 2010.
+- **La gente y los vehículos:** si un jugador aparca un vehículo en un paso, la gente del recinto ya no lo atraviesa:
+  busca otro sitio o se para antes. Los perros sueltos se apartan, y el tatuador del estudio se levanta cuando tatúa
+  otro jugador.
+- **Cuatro grafitis más,** sin el trozo de pared del vídeo pegado.
+
+![La nave 5, en diente de sierra](capturas/2027-01-01/128_nave_5_diente_de_sierra.jpg)
+![Los lucernarios de las naves 7 y 8](capturas/2027-01-01/129_naves_7_8_lucernarios.jpg)
+![La chimenea](capturas/2027-01-01/130_chimenea.jpg)
+![Los bloques de enfrente](capturas/2027-01-01/131_bloques_de_enfrente.jpg)
+![Un vehículo aparcado](capturas/2027-01-01/132_vehiculo_aparcado.jpg)
+
 ## 1/1/2027, la beta 12
 
 - **Beta 12: los tatuajes.** Ya te los puedes hacer. Sale para el ordenador, Android e iPhone.

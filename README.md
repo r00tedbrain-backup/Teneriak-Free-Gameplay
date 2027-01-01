@@ -14,11 +14,12 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 
 - **El recinto:**
   - los 23 edificios en su sitio y a su tamaño, sacados de las ortofotos de 2010 del ICGC y corregidos con el
-    Catastro de 2010, y a su altura, con la forma de sus cubiertas, medida con el LiDAR de julio de 2010;
+    Catastro de 2010, y a su altura, con la forma de sus cubiertas (los dientes de sierra de la nave 5, los
+    lucernarios de las naves 7 y 8), medida con el LiDAR de julio de 2010, que también dice dónde estaba la chimenea;
   - sus interiores y el vallado, con el portón verde de la entrada principal en la C/ Indústria, la cancela de la
     esquina de las oficinas, que se abre y se cierra, la pasarela del Besòs y el porche del chalet;
-  - alrededor, las calles con sus marcas, señales y árboles, las vías con trenes de cercanías y los coches aparcados
-    donde los enseña la ortofoto.
+  - alrededor, las calles con sus marcas, señales y árboles, los bloques de pisos de enfrente y la estación, en su
+    sitio y a su altura, las vías con trenes de cercanías y los coches aparcados donde los enseña la ortofoto.
 - **Las oficinas,** como las recuerda quien vivió allí: se entra por la esquina y se sube por la escalera a la planta
   alta, la habitable, y de ahí se pasa a la de la nave 1, con los comedores comunes y el centro social. La planta baja
   está abandonada, con máquinas viejas de curtidos y de textil.
@@ -94,7 +95,8 @@ política de privacidad del juego está en [privacidad.md](privacidad.md).
 - **La calidad gráfica,** en el ordenador: alta, media o baja.
 - **La gente del recinto:** gente anónima de cada grupo que hace su vida según la hora (de día, 60): charlan, se
   sientan, trabajan, beben en la barra y bailan en las fiestas. Tres punkis van con su perro, y los perros ladran a
-  quien se acerca.
+  quien se acerca. No atraviesan los vehículos que deja aparcados un jugador: si uno les corta el paso, buscan otro
+  sitio o se paran antes.
 - **La rave de la nave 4,** siempre en marcha, de día y de noche, con su DJ si no pincha ningún jugador. En cada fiesta,
   quien está en la pista vota el tema siguiente, y suena el más votado.
 - **Los grafitis** que había entonces, sacados de un vídeo de la época; los que no se sabe en qué pared estaban van, de
@@ -125,6 +127,8 @@ su permiso.
 | ![La entrada principal](capturas/2027-01-01/117_entrada_principal.jpg)<br>La entrada principal, en la C/ Indústria | ![La cancela de las oficinas](capturas/2027-01-01/118_cancela_oficinas.jpg)<br>La cancela de la esquina de las oficinas, abierta |
 | ![La pasarela del Besòs](capturas/2027-01-01/119_pasarela_besos.jpg)<br>La pasarela del Besòs | ![El porche del chalet](capturas/2027-01-01/123_porche_chalet.jpg)<br>El porche del chalet, con sus dos escaleras |
 | ![La casa de la nave 18](capturas/2027-01-01/124_casa_italianos.jpg)<br>La casa de la nave 18, con su remate curvo y su porche | ![Los grafitis del porche](capturas/2027-01-01/127_grafitis_porche.jpg)<br>Los grafitis del porche del chalet |
+| ![La nave 5, en diente de sierra](capturas/2027-01-01/128_nave_5_diente_de_sierra.jpg)<br>La nave 5, en diente de sierra, como la ve el LiDAR de julio de 2010 | ![Los lucernarios de las naves 7 y 8](capturas/2027-01-01/129_naves_7_8_lucernarios.jpg)<br>Las naves 7 y 8, con el escalón de sus lucernarios |
+| ![La chimenea](capturas/2027-01-01/130_chimenea.jpg)<br>La chimenea, donde la ponen el LiDAR y las ortofotos de 2010 y 2011 | ![Los bloques de enfrente](capturas/2027-01-01/131_bloques_de_enfrente.jpg)<br>Los bloques de pisos de enfrente y la estación, con el Catastro y el LiDAR de 2010 |
 
 ### Por dentro
 
@@ -148,6 +152,7 @@ su permiso.
 | ![Caravanas de noche](capturas/2026-12-29/54_caravanas_noche.jpg)<br>De noche, las cortinas encendidas | ![La nave 9](capturas/2026-12-29/55_vehiculos_nave_9.jpg)<br>Una caravana con toldo en la nave 9 |
 | ![Un pasillo entre naves](capturas/2026-12-29/56_pasillo_camiones.jpg)<br>Camiones vivienda en un pasillo entre naves | ![La hoguera del patio de las ruinas](capturas/2026-12-29/60_hoguera_patio_ruinas.jpg)<br>La hoguera del patio de las ruinas: se usa desde fuera del círculo de piedras |
 | ![El chalet de noche](capturas/2026-12-29/61_chalet_planta_alta_noche.jpg)<br>La planta alta del chalet de noche, con las sombras de los muebles | ![Perros junto a la hoguera](capturas/2026-12-29/76_perros_hoguera.jpg)<br>De noche, los perros se sientan junto a las hogueras |
+| ![Un vehículo aparcado](capturas/2027-01-01/132_vehiculo_aparcado.jpg)<br>Una camper aparcada en un paso: la gente del recinto ya no la atraviesa | |
 
 ### Las fiestas
 
