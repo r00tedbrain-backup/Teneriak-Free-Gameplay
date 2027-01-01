@@ -2,6 +2,24 @@
 
 Lo más nuevo, arriba. Las capturas de cada día están en `capturas/<fecha>/`.
 
+## 1/1/2027, la beta 14
+
+- **Beta 14: las naves 1 y 4, donde las ponen el Catastro y el LiDAR de 2010.** Sale para el ordenador, Android e
+  iPhone.
+- **Las naves 1 y 4:** sus muros estaban corridos unos 60 cm. Ahora van sobre las líneas del Catastro, con la cumbrera
+  en el medio, como la ve el LiDAR. Con ellas se mueven los edificios pegados y la fachada de la C/ Bilbao, con su reloj
+  y sus rótulos.
+- **Dentro de la nave 1,** todo vuelve a caber en su ancho nuevo, también lo que se decide en asamblea: los sofás y el
+  proyector del centro social y la cocina nueva del restaurante.
+- **Las casas de la nave 3** vuelven a ser tres, cada una con su cocina: ahora también se pueden levantar contra el
+  muro oblicuo de la nave.
+- **Arreglos:** un camión del patio de la depuradora que no se podía coger, porque las cajas de la fiesta le tapaban la
+  puerta, y dos farolas que no estaban bien puestas.
+
+![Las casas de la nave 3](capturas/2027-01-01/133_casas_nave_3.jpg)
+![El centro social, con los sofás y el proyector](capturas/2027-01-01/134_centro_social_proyector.jpg)
+![La cocina nueva del restaurante](capturas/2027-01-01/135_restaurante_cocina_nueva.jpg)
+
 ## 1/1/2027, la beta 13
 
 - **Beta 13: el recinto, más fiel a 2010.** Sale para el ordenador, Android e iPhone.

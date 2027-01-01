@@ -140,6 +140,7 @@ su permiso.
 | ![Máquinas de curtidos](capturas/2026-12-29/34_maquinas_curtidos.jpg)<br>Máquinas viejas de curtidos: bombo, descarnadora, prensa de pieles y mesa con caballete | ![Máquinas de textil](capturas/2026-12-29/35_maquinas_textil.jpg)<br>Y de textil: telar, máquina de coser industrial, tricotosa y bobinadora |
 | ![El paso entre la nave 1 y la 19](capturas/2026-12-29/52_paso_nave_1_19.jpg)<br>El paso entre la nave 1 y la 19, en la planta baja | |
 | ![Los comedores comunes](capturas/2026-12-29/40_planta_alta_comedores.jpg)<br>La planta alta de la nave 1, con los comedores comunes | ![La planta baja abandonada](capturas/2026-12-29/41_planta_baja_abandonada.jpg)<br>La planta baja de las oficinas, abandonada, con las máquinas en su sitio |
+| ![El centro social, con los sofás y el proyector](capturas/2027-01-01/134_centro_social_proyector.jpg)<br>El centro social, con los sofás y el proyector que se deciden en asamblea | ![La cocina nueva del restaurante](capturas/2027-01-01/135_restaurante_cocina_nueva.jpg)<br>La cocina nueva del restaurante, otra mejora de la asamblea |
 
 ### La okupa
 
@@ -152,7 +153,7 @@ su permiso.
 | ![Caravanas de noche](capturas/2026-12-29/54_caravanas_noche.jpg)<br>De noche, las cortinas encendidas | ![La nave 9](capturas/2026-12-29/55_vehiculos_nave_9.jpg)<br>Una caravana con toldo en la nave 9 |
 | ![Un pasillo entre naves](capturas/2026-12-29/56_pasillo_camiones.jpg)<br>Camiones vivienda en un pasillo entre naves | ![La hoguera del patio de las ruinas](capturas/2026-12-29/60_hoguera_patio_ruinas.jpg)<br>La hoguera del patio de las ruinas: se usa desde fuera del círculo de piedras |
 | ![El chalet de noche](capturas/2026-12-29/61_chalet_planta_alta_noche.jpg)<br>La planta alta del chalet de noche, con las sombras de los muebles | ![Perros junto a la hoguera](capturas/2026-12-29/76_perros_hoguera.jpg)<br>De noche, los perros se sientan junto a las hogueras |
-| ![Un vehículo aparcado](capturas/2027-01-01/132_vehiculo_aparcado.jpg)<br>Una camper aparcada en un paso: la gente del recinto ya no la atraviesa | |
+| ![Un vehículo aparcado](capturas/2027-01-01/132_vehiculo_aparcado.jpg)<br>Una camper aparcada en un paso: la gente del recinto ya no la atraviesa | ![Las casas de la nave 3](capturas/2027-01-01/133_casas_nave_3.jpg)<br>Las casas de la nave 3, también contra su muro oblicuo |
 
 ### Las fiestas
 
